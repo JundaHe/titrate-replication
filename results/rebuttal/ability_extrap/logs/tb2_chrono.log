@@ -1,0 +1,6 @@
+tb2@chrono random rep 0 done (9s) lam=1.0 lam_cert=3.0 eps=0.04: K=56 hit=0.75 eps=0.03: K=86 hit=0.69 eps=0.02: K=89 hit=0.53
+tb2@chrono random rep 1 done (10s) lam=1.0 lam_cert=10.0 eps=0.04: K=52 hit=0.78 eps=0.03: K=69 hit=0.81 eps=0.02: K=89 hit=0.56
+tb2@chrono random rep 2 done (11s) lam=1.0 lam_cert=100.0 eps=0.04: K=54 hit=0.84 eps=0.03: K=84 hit=0.88 eps=0.02: K=89 hit=0.47
+tb2@chrono random rep 3 done (12s) lam=1.0 lam_cert=10.0 eps=0.04: K=60 hit=0.97 eps=0.03: K=86 hit=0.66 eps=0.02: K=89 hit=0.56
+tb2@chrono random rep 4 done (13s) lam=1.0 lam_cert=1.0 eps=0.04: K=60 hit=0.94 eps=0.03: K=86 hit=0.81 eps=0.02: K=89 hit=0.50
+tb2@chrono random rep 5 done (13s) lam=1.0 lam_cert=3.0 eps=0.04: K=54 hit=0.97 eps=0.03: K=85 hit=0.84 eps=0.02: K=89 hit=0.66

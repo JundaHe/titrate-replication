@@ -1,0 +1,1 @@
+hal:corebench_hard K=4: ours(cap) 0.621  ours(no cap) 0.656  Fluid 0.589 | cap−Fluid +0.032 [-0.009  0.077]  nocap−Fluid +0.068 [0.016 0.127] | ATLAS 0.594  nocap−ATLAS +0.062 [0.025 0.101]

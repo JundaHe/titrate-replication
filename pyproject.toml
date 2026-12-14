@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "titrate-replication"
+version = "0.1.0"
+description = "Replication package for TITRATE: Evaluating LLM Agents with Fewer Executions"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.10",
+    "scikit-learn>=1.2",
+    "pandas>=1.5",
+    "torch>=2.0",
+    "matplotlib>=3.7",
+    "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+# Trajectory summarisation and MiniLM embeddings for the PTA-IRT baseline (baselines/prepare_summary_data.py).
+pta = ["sentence-transformers>=2.2", "openai>=1.0"]
+# Leaderboard downloads (data_prep/).
+fetch = ["boto3", "requests", "huggingface_hub", "pyarrow"]
+
+[tool.setuptools.packages.find]
+include = ["budgetcert*", "pta*", "traj*"]
+
+[tool.setuptools.package-data]
+traj = ["prompts/*.txt"]

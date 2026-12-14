@@ -1,0 +1,68 @@
+{
+ "split": "indep_tbench_cv5",
+ "fold": 0,
+ "train_models": [
+  {
+   "folder": "20250711_openhands_claude-4-sonnet"
+  },
+  {
+   "folder": "20250811_cursor-cli_claude-4-sonnet"
+  },
+  {
+   "folder": "20250825_swe-agent-mini_claude-4-sonnet"
+  },
+  {
+   "folder": "20250911_chaterm_claude-4-sonnet"
+  },
+  {
+   "folder": "20250923_droid_claude-4-1-opus"
+  },
+  {
+   "folder": "20250923_droid_claude-4-sonnet"
+  },
+  {
+   "folder": "20250924_droid_gpt-5"
+  },
+  {
+   "folder": "20251001_droid_claude-4-5-sonnet"
+  },
+  {
+   "folder": "20251012_alpha_claude-4-5-sonnet"
+  },
+  {
+   "folder": "20251013_ante_claude_4-5_sonnet"
+  },
+  {
+   "folder": "20251016_Chaterm_claude-4-5-sonnet"
+  },
+  {
+   "folder": "20251016_apex_agent_gpt-5"
+  },
+  {
+   "folder": "20251026_iflow-cli_Qwen3-Coder-480A30"
+  },
+  {
+   "folder": "20251108_abacusai-desktop_multiple"
+  },
+  {
+   "folder": "20251111_iflow-cli_Minimax-M2"
+  },
+  {
+   "folder": "ob1-09-10-25"
+  }
+ ],
+ "test_models": [
+  {
+   "folder": "20251019_apex_agent_claude-4-5-sonnet"
+  },
+  {
+   "folder": "20251010_Chaterm_claude-4-5-sonnet"
+  },
+  {
+   "folder": "20251017_deepagent-desktop_claude-4-5-sonnet"
+  },
+  {
+   "folder": "20250926_ante_claude-4-sonnet"
+  }
+ ]
+}

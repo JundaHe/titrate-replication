@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+& \multicolumn{3}{c}{$\varepsilon = 4$ points} & \multicolumn{3}{c}{$\varepsilon = 3$ points} & \multicolumn{3}{c}{$\varepsilon = 2$ points} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Bank (tasks) & oracle & \method & met$_{\text{o}}$ & oracle & \method & met$_{\text{o}}$ & oracle & \method & met$_{\text{o}}$ \\
+\midrule
+Verified (500) & 0 & 112 & 1.00 & 0 & 170 & 1.00 & 108 & 191 & 0.99 \\
+Lite (300) & 0 & 62 & 1.00 & 41 & 105 & 0.99 & 103 & 148 & 0.99 \\
+CORE (45) & 25 & 30 & 0.97 & 30 & 33 & 0.97 & 34 & 38 & 0.97 \\
+$\tau$-bench (50) & 36 & 41 & 0.99 & 40 & 44 & 0.99 & 44 & 46 & 0.99 \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{How many tasks an oracle needs.} \emph{oracle}: the smallest count at which an estimator that knows every test agent's ability exactly, runs the most uncertain tasks first and predicts the rest from the calibrated task parameters places an expected 0.95 of the test agents within $\varepsilon$ of the full-bank score (exact Poisson-binomial probabilities; the same 30 splits, test agents and calibration fit as Table~\ref{tab:stop}). \emph{\method}: the mean stopping count of Table~\ref{tab:stop}. met$_{\text{o}}$: the expected share the oracle reaches at \method's count. On the small banks the oracle itself must run most of the bank: the counts in Table~\ref{tab:stop} are set by the tolerance, not by the estimator.}
+\label{tab:oracle_bound}
+\end{table}

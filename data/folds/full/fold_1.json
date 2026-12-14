@@ -1,0 +1,87 @@
+{
+  "split": "model",
+  "train_ratio": 0.7142857142857143,
+  "seed": 42,
+  "grouped": true,
+  "n_models": 14,
+  "n_train": 10,
+  "n_test": 4,
+  "n_name_groups": 14,
+  "instance_scope": "SWE-bench_Lite test (300 instances, full subset for consistency eval)",
+  "train_models": [
+    {
+      "folder": "20251027_salesforce_SAGE",
+      "name": "Salesforce AI Research SAGE (bash-only)"
+    },
+    {
+      "folder": "20240402_sweagent_claude3opus",
+      "name": "SWE-agent + Claude 3 Opus"
+    },
+    {
+      "folder": "20250522_amazon-q-developer-agent-20250405-dev",
+      "name": "Amazon Q Developer Agent (v20250405-dev)"
+    },
+    {
+      "folder": "20240728_sweagent_gpt4o",
+      "name": "SWE-agent + GPT 4o (2024-05-13)"
+    },
+    {
+      "folder": "20240402_sweagent_gpt4",
+      "name": "SWE-agent + GPT 4 (1106)"
+    },
+    {
+      "folder": "20241103_OpenHands-CodeAct-2.1-sonnet-20241022",
+      "name": "OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022)"
+    },
+    {
+      "folder": "20241121_autocoderover-v2.0-claude-3-5-sonnet-20241022",
+      "name": "AutoCodeRover-v2.0 (Claude-3.5-Sonnet-20241022)"
+    },
+    {
+      "folder": "20250131_amazon-q-developer-agent-20241202-dev",
+      "name": "Amazon Q Developer Agent (v20241202-dev)"
+    },
+    {
+      "folder": "20251219_sonar-foundation-agent_claude-opus-4-5",
+      "name": "Sonar Foundation Agent + Claude 4.5 Opus"
+    },
+    {
+      "folder": "20250227_sweagent-claude-3-7-20250219",
+      "name": "SWE-agent 1.0 (Claude 3.7 Sonnet)"
+    }
+  ],
+  "test_models": [
+    {
+      "folder": "20250605_atlassian-rovo-dev",
+      "name": "Atlassian Rovo Dev (2025-06-05)"
+    },
+    {
+      "folder": "20240820_honeycomb",
+      "name": "Honeycomb"
+    },
+    {
+      "folder": "20240620_sweagent_claude3.5sonnet",
+      "name": "SWE-agent + Claude 3.5 Sonnet"
+    },
+    {
+      "folder": "20240721_amazon-q-developer-agent-20240719-dev",
+      "name": "Amazon Q Developer Agent (v20240719-dev)"
+    }
+  ],
+  "notes": "Fit on train_models' summaries; evaluate on test_models (full Lite 300 instances). Grouped by display name: same-name submissions never cross train/test.",
+  "fold": 1,
+  "n_folds": 4,
+  "test_name_groups": [
+    "Amazon Q Developer Agent (v20240719-dev)",
+    "Atlassian Rovo Dev (2025-06-05)",
+    "Honeycomb",
+    "SWE-agent + Claude 3.5 Sonnet"
+  ],
+  "filter_note": "pre_split_full_traj>=2200",
+  "filter_protocol": {
+    "order": "filter_then_split",
+    "min_summary_cells": 2200,
+    "n_items": 2294,
+    "n_models_before_split": 14
+  }
+}

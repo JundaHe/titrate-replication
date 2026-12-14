@@ -1,0 +1,755 @@
+{
+  "sources": {
+    "history": {
+      "path": "rebuttal/history_current/summary.json",
+      "sha256": "576ada8ff049d6164c19248660ee2170e0cbb8264fbc5d86f83a233b93183719"
+    },
+    "active": {
+      "path": "audit/active_cert/summary.json",
+      "sha256": "699cca743670888900388d2ce5b1218f4f296a116dcc9b95cbdde612f344a75b"
+    },
+    "reruns": {
+      "path": "rebuttal/toolathlon_baselines/rerun_allocation_check.json",
+      "sha256": "09d6edc831899d92166121a46a0a65d89bc5b143f96f4b79b27fecb102be6b7e"
+    },
+    "baselines": {
+      "path": "rebuttal/toolathlon_baselines/summary.json",
+      "sha256": "d0bbfc57cb6e94bf6c8671ccdabc6d9759bfbe50a6fc53b76cdc32c51bc683f2"
+    },
+    "cost": {
+      "path": "rebuttal/toolathlon_cost/summary.json",
+      "sha256": "4f3c3b28f054ae63f2f594b056f12bf1ed18dee8ed467f49e4c5be3faa4d60c6"
+    }
+  },
+  "history": {
+    "indep_verified": {
+      "label": "SWE-bench Verified",
+      "tasks": 50,
+      "full_history": 130,
+      "smallest_tested_history": 15,
+      "sizes": {
+        "5": {
+          "mae_points": 4.7618376877839586,
+          "delta_points": 2.4213623717406505,
+          "delta_ci": [
+            1.8466876737642475,
+            2.997598353218159
+          ],
+          "within_half_point": false
+        },
+        "15": {
+          "mae_points": 2.5431369139852738,
+          "delta_points": 0.20266159794196525,
+          "delta_ci": [
+            0.0785813716318417,
+            0.3215162891176133
+          ],
+          "within_half_point": true
+        },
+        "20": {
+          "mae_points": 2.4567906320899877,
+          "delta_points": 0.11631531604667843,
+          "delta_ci": [
+            0.0029445899052168217,
+            0.22322935836347083
+          ],
+          "within_half_point": true
+        },
+        "30": {
+          "mae_points": 2.34159200568996,
+          "delta_points": 0.0011166896466510738,
+          "delta_ci": [
+            -0.09248990883117086,
+            0.09839038050857679
+          ],
+          "within_half_point": true
+        },
+        "130": {
+          "mae_points": 2.340475316043309,
+          "delta_points": 0.0,
+          "delta_ci": [
+            0.0,
+            0.0
+          ],
+          "within_half_point": true
+        }
+      }
+    },
+    "indep_lite": {
+      "label": "SWE-bench Lite",
+      "tasks": 30,
+      "full_history": 63,
+      "smallest_tested_history": 20,
+      "sizes": {
+        "5": {
+          "mae_points": 4.529094215902739,
+          "delta_points": 2.1528346726752625,
+          "delta_ci": [
+            1.7641049166160554,
+            2.5509277945884867
+          ],
+          "within_half_point": false
+        },
+        "15": {
+          "mae_points": 2.785206752369865,
+          "delta_points": 0.4089472091423898,
+          "delta_ci": [
+            0.20209768240912765,
+            0.6195388165465381
+          ],
+          "within_half_point": false
+        },
+        "20": {
+          "mae_points": 2.5926434394041435,
+          "delta_points": 0.21638389617666895,
+          "delta_ci": [
+            0.062098755791190986,
+            0.3637754573260987
+          ],
+          "within_half_point": true
+        },
+        "30": {
+          "mae_points": 2.4307554504364313,
+          "delta_points": 0.05449590720895637,
+          "delta_ci": [
+            -0.06796927996574988,
+            0.18151098927565626
+          ],
+          "within_half_point": true
+        },
+        "63": {
+          "mae_points": 2.3762595432274747,
+          "delta_points": 0.0,
+          "delta_ci": [
+            0.0,
+            0.0
+          ],
+          "within_half_point": true
+        }
+      }
+    },
+    "hal:corebench_hard": {
+      "label": "CORE-bench Hard",
+      "tasks": 4,
+      "full_history": 49,
+      "smallest_tested_history": 49,
+      "sizes": {
+        "5": {
+          "mae_points": 10.162809837579767,
+          "delta_points": 3.255008121449309,
+          "delta_ci": [
+            1.9927880619059584,
+            4.789949670857429
+          ],
+          "within_half_point": false
+        },
+        "15": {
+          "mae_points": 7.972327458812273,
+          "delta_points": 1.0645257426818138,
+          "delta_ci": [
+            0.6961410031999287,
+            1.4611181772603477
+          ],
+          "within_half_point": false
+        },
+        "20": {
+          "mae_points": 7.42034305523274,
+          "delta_points": 0.5125413391022848,
+          "delta_ci": [
+            -0.03955937990227323,
+            1.0844563129998241
+          ],
+          "within_half_point": false
+        },
+        "30": {
+          "mae_points": 7.5762477643093495,
+          "delta_points": 0.6684460481788933,
+          "delta_ci": [
+            0.20825608892059275,
+            1.1587379710676604
+          ],
+          "within_half_point": false
+        },
+        "49": {
+          "mae_points": 6.907801716130456,
+          "delta_points": 0.0,
+          "delta_ci": [
+            0.0,
+            0.0
+          ],
+          "within_half_point": true
+        }
+      }
+    },
+    "hal:taubench_airline": {
+      "label": "\u03c4-bench airline",
+      "tasks": 5,
+      "full_history": 35,
+      "smallest_tested_history": 35,
+      "sizes": {
+        "5": {
+          "mae_points": 9.240418399036773,
+          "delta_points": 1.6626380265626226,
+          "delta_ci": [
+            0.7499475689097729,
+            2.610233126631246
+          ],
+          "within_half_point": false
+        },
+        "15": {
+          "mae_points": 8.065818059028663,
+          "delta_points": 0.48803768655451185,
+          "delta_ci": [
+            -0.15669205739644754,
+            1.1578217056450997
+          ],
+          "within_half_point": false
+        },
+        "20": {
+          "mae_points": 7.345168748744384,
+          "delta_points": -0.23261162372976812,
+          "delta_ci": [
+            -0.8347816689651447,
+            0.4014332008374875
+          ],
+          "within_half_point": true
+        },
+        "30": {
+          "mae_points": 7.891613589711166,
+          "delta_points": 0.3138332172370133,
+          "delta_ci": [
+            -0.18025931551663732,
+            0.7885588375413592
+          ],
+          "within_half_point": false
+        },
+        "35": {
+          "mae_points": 7.577780372474152,
+          "delta_points": 0.0,
+          "delta_ci": [
+            0.0,
+            0.0
+          ],
+          "within_half_point": true
+        }
+      }
+    },
+    "tb2": {
+      "label": "Terminal-Bench 2.0",
+      "tasks": 9,
+      "full_history": 95,
+      "smallest_tested_history": 15,
+      "sizes": {
+        "5": {
+          "mae_points": 7.8973680360298895,
+          "delta_points": 3.4711954193943724,
+          "delta_ci": [
+            2.6948035318397956,
+            4.273557429502377
+          ],
+          "within_half_point": false
+        },
+        "15": {
+          "mae_points": 4.480793739782277,
+          "delta_points": 0.05462112314675814,
+          "delta_ci": [
+            -0.2413129855937143,
+            0.35038507342661973
+          ],
+          "within_half_point": true
+        },
+        "20": {
+          "mae_points": 4.38272191682305,
+          "delta_points": -0.04345069981246901,
+          "delta_ci": [
+            -0.3331721381170992,
+            0.24557946704440106
+          ],
+          "within_half_point": true
+        },
+        "30": {
+          "mae_points": 4.214698514775944,
+          "delta_points": -0.21147410185957446,
+          "delta_ci": [
+            -0.4575097985377798,
+            0.0471001591570964
+          ],
+          "within_half_point": true
+        },
+        "95": {
+          "mae_points": 4.42617261663552,
+          "delta_points": 0.0,
+          "delta_ci": [
+            0.0,
+            0.0
+          ],
+          "within_half_point": true
+        }
+      }
+    }
+  },
+  "reruns": {
+    "comparison": "identical repeat-aware score estimator; uniform+model versus ours; same first pass and recorded-attempt ordering",
+    "same_budget": {
+      "162": {
+        "uniform_same_estimator_mae": 1.3499189582620488,
+        "titrate_mae": 0.9331554558124856,
+        "difference": -0.4167635024495631,
+        "ci95": [
+          -0.5387258512868276,
+          -0.30369890282779316
+        ]
+      },
+      "216": {
+        "uniform_same_estimator_mae": 0.8847255916488045,
+        "titrate_mae": 0.5495734281239193,
+        "difference": -0.3351521635248851,
+        "ci95": [
+          -0.4288409876257213,
+          -0.2444025901132123
+        ]
+      },
+      "259": {
+        "uniform_same_estimator_mae": 0.6430369745679949,
+        "titrate_mae": 0.21763967142942822,
+        "difference": -0.4253973031385667,
+        "ci95": [
+          -0.49527536050728344,
+          -0.35661281386396976
+        ]
+      },
+      "270": {
+        "uniform_same_estimator_mae": 0.5634689840261242,
+        "titrate_mae": 0.131189493887354,
+        "difference": -0.43227949013877015,
+        "ci95": [
+          -0.4869589426341467,
+          -0.3764331441089478
+        ]
+      }
+    },
+    "matched_accuracy_observed": {
+      "titrate_runs": 216,
+      "uniform_runs": 270,
+      "runs_saved_fraction": 0.19999999999999996,
+      "titrate_mae": 0.5495734281239193,
+      "uniform_mae": 0.5634689840261242,
+      "difference_ci95": [
+        -0.087210780769326,
+        0.060033092533255984
+      ]
+    }
+  },
+  "cost": {
+    "protocol": "Original 30 rerun splits/paths; cost = count * agent-task mean reported USD. Complete task-cost vectors and positive total cost required. No costs used for selection. Primary aggregation averages within model over splits, then equally across eligible models.",
+    "eligible_models": 14,
+    "eligible_test_occurrences": 111,
+    "task_cost_sha256": "ed2f9ae9a2ef1374d330422f23f9f180440d4d8393a5aeb0403fb40ece3c7ab0",
+    "max_original_mae_difference": 0.0,
+    "table": [
+      {
+        "arm": "uniform+model",
+        "runs": 108,
+        "n_test_occurrences": 111,
+        "mae_pp": 1.7508260895050165,
+        "mean_cost_usd": 196.34966428571425
+      },
+      {
+        "arm": "ours",
+        "runs": 108,
+        "n_test_occurrences": 111,
+        "mae_pp": 1.7508260895050165,
+        "mean_cost_usd": 196.34966428571425
+      },
+      {
+        "arm": "uniform+model",
+        "runs": 162,
+        "n_test_occurrences": 111,
+        "mae_pp": 1.3778082924313484,
+        "mean_cost_usd": 294.8501392913832
+      },
+      {
+        "arm": "ours",
+        "runs": 162,
+        "n_test_occurrences": 111,
+        "mae_pp": 0.9855441105084782,
+        "mean_cost_usd": 271.6560892618757
+      },
+      {
+        "arm": "uniform+model",
+        "runs": 216,
+        "n_test_occurrences": 111,
+        "mae_pp": 0.8620888818598712,
+        "mean_cost_usd": 392.6993285714285
+      },
+      {
+        "arm": "ours",
+        "runs": 216,
+        "n_test_occurrences": 111,
+        "mae_pp": 0.5454892460549181,
+        "mean_cost_usd": 367.0400993302663
+      },
+      {
+        "arm": "uniform+model",
+        "runs": 259,
+        "n_test_occurrences": 111,
+        "mae_pp": 0.6375251706007911,
+        "mean_cost_usd": 469.88901780899323
+      },
+      {
+        "arm": "ours",
+        "runs": 259,
+        "n_test_occurrences": 111,
+        "mae_pp": 0.19669888768987628,
+        "mean_cost_usd": 441.25156625937547
+      },
+      {
+        "arm": "uniform+model",
+        "runs": 270,
+        "n_test_occurrences": 111,
+        "mae_pp": 0.5661215147256257,
+        "mean_cost_usd": 488.4990184067025
+      },
+      {
+        "arm": "ours",
+        "runs": 270,
+        "n_test_occurrences": 111,
+        "mae_pp": 0.12250382225131586,
+        "mean_cost_usd": 464.40587422648116
+      }
+    ],
+    "comparison": {
+      "ours_runs": 216,
+      "uniform_runs": 270,
+      "ours_mae_pp": 0.5454892460549181,
+      "uniform_mae_pp": 0.5661215147256257,
+      "mean_paired_mae_difference_pp": -0.020632268670707565,
+      "paired_mae_difference_ci95_pp": [
+        -0.17267040119682117,
+        0.1556787287727341
+      ],
+      "mean_relative_cost_saving": 0.2537125272676252,
+      "model_bootstrap_cost_saving_ci95": [
+        0.24138358595712373,
+        0.26505843300811704
+      ],
+      "pooled_cost_saving": 0.24863697673864094,
+      "full_evaluation_runs": 324,
+      "mean_full_cost_usd": 589.0489928571429,
+      "mean_relative_cost_saving_vs_full": 0.38053595144954067,
+      "pooled_cost_saving_vs_full": 0.3768937664251615,
+      "ours_mean_cost_usd": 367.0400993302663,
+      "uniform_mean_cost_usd": 488.4990184067025
+    },
+    "per_model": [
+      {
+        "agent": 0,
+        "name": "claude-4-sonnet-0514",
+        "ours_cost_usd": 938.2387708333333,
+        "uniform_cost_usd": 1252.93545,
+        "savings_fraction": 0.2511675115958022,
+        "ours_mae_pp": 0.3685327178375969,
+        "uniform_mae_pp": 0.7668282213510798,
+        "full_cost_usd": 1516.1579999999997,
+        "savings_vs_full_fraction": 0.38117348532716677
+      },
+      {
+        "agent": 1,
+        "name": "claude-4.5-haiku-1001",
+        "ours_cost_usd": 712.0967714285713,
+        "uniform_cost_usd": 955.2710333333332,
+        "savings_fraction": 0.25456048955679833,
+        "ours_mae_pp": 1.2262987702665618,
+        "uniform_mae_pp": 0.4371518721211602,
+        "full_cost_usd": 1147.4633000000003,
+        "savings_vs_full_fraction": 0.37941651691294087
+      },
+      {
+        "agent": 2,
+        "name": "claude-4.5-opus",
+        "ours_cost_usd": 895.4845399999998,
+        "uniform_cost_usd": 1182.9750933333335,
+        "savings_fraction": 0.24302333578575674,
+        "ours_mae_pp": 0.558514649627111,
+        "uniform_mae_pp": 0.4553723176131652,
+        "full_cost_usd": 1419.3000000000004,
+        "savings_vs_full_fraction": 0.36906606073416504
+      },
+      {
+        "agent": 3,
+        "name": "claude-4.5-sonnet-0929",
+        "ours_cost_usd": 721.1791095238093,
+        "uniform_cost_usd": 975.4121095238095,
+        "savings_fraction": 0.2606416277978292,
+        "ours_mae_pp": 1.1957698802451726,
+        "uniform_mae_pp": 0.7303249492631233,
+        "full_cost_usd": 1166.6057,
+        "savings_vs_full_fraction": 0.381814172925943
+      },
+      {
+        "agent": 6,
+        "name": "gemini-2.5-flash",
+        "ours_cost_usd": 8.927037499999999,
+        "uniform_cost_usd": 11.167352083333332,
+        "savings_fraction": 0.2006128728292611,
+        "ours_mae_pp": 0.5933565133436353,
+        "uniform_mae_pp": 0.6218498440024127,
+        "full_cost_usd": 13.20875,
+        "savings_vs_full_fraction": 0.32415728210466555
+      },
+      {
+        "agent": 7,
+        "name": "gemini-2.5-pro",
+        "ours_cost_usd": 139.50386111111115,
+        "uniform_cost_usd": 182.54560555555557,
+        "savings_fraction": 0.23578625359647554,
+        "ours_mae_pp": 0.33136135761657837,
+        "uniform_mae_pp": 0.5914257821067372,
+        "full_cost_usd": 223.68630000000005,
+        "savings_vs_full_fraction": 0.37634150544261713
+      },
+      {
+        "agent": 8,
+        "name": "gemini-3-pro-preview",
+        "ours_cost_usd": 250.16300833333332,
+        "uniform_cost_usd": 349.4173208333333,
+        "savings_fraction": 0.2840566468293161,
+        "ours_mae_pp": 0.8280897952957077,
+        "uniform_mae_pp": 0.6196648423417078,
+        "full_cost_usd": 418.68039999999996,
+        "savings_vs_full_fraction": 0.40249649056097836
+      },
+      {
+        "agent": 9,
+        "name": "glm-4.6",
+        "ours_cost_usd": 127.99475000000004,
+        "uniform_cost_usd": 175.7319,
+        "savings_fraction": 0.27164760638222174,
+        "ours_mae_pp": 0.6134912874113024,
+        "uniform_mae_pp": 0.7943582615345433,
+        "full_cost_usd": 213.4702,
+        "savings_vs_full_fraction": 0.4004092842935453
+      },
+      {
+        "agent": 12,
+        "name": "gpt-5-mini",
+        "ours_cost_usd": 45.64336833333333,
+        "uniform_cost_usd": 62.741045,
+        "savings_fraction": 0.27251182486148695,
+        "ours_mae_pp": 0.33126942829560996,
+        "uniform_mae_pp": 0.5355018539252487,
+        "full_cost_usd": 75.17229999999998,
+        "savings_vs_full_fraction": 0.39281665808637833
+      },
+      {
+        "agent": 15,
+        "name": "grok-4-fast",
+        "ours_cost_usd": 24.7440641025641,
+        "uniform_cost_usd": 34.1770641025641,
+        "savings_fraction": 0.2760038127234077,
+        "ours_mae_pp": 0.33764805304042655,
+        "uniform_mae_pp": 0.6939056213070985,
+        "full_cost_usd": 41.59019999999999,
+        "savings_vs_full_fraction": 0.40505061041870183
+      },
+      {
+        "agent": 16,
+        "name": "grok-code-fast-1",
+        "ours_cost_usd": 29.659731944444445,
+        "uniform_cost_usd": 41.411206944444444,
+        "savings_fraction": 0.283775235427581,
+        "ours_mae_pp": 0.40937949486003467,
+        "uniform_mae_pp": 0.3375723699348063,
+        "full_cost_usd": 49.74144999999999,
+        "savings_vs_full_fraction": 0.4037220076124751
+      },
+      {
+        "agent": 18,
+        "name": "minimax-m2",
+        "ours_cost_usd": 34.467080952380954,
+        "uniform_cost_usd": 46.05114285714286,
+        "savings_fraction": 0.25154776159838854,
+        "ours_mae_pp": 0.1574094429517412,
+        "uniform_mae_pp": 0.4206007859885163,
+        "full_cost_usd": 55.71620000000001,
+        "savings_vs_full_fraction": 0.38138134057274276
+      },
+      {
+        "agent": 19,
+        "name": "o3",
+        "ours_cost_usd": 1116.3253761904762,
+        "uniform_cost_usd": 1445.4625619047622,
+        "savings_fraction": 0.22770370841052057,
+        "ours_mae_pp": 0.39024555654798604,
+        "uniform_mae_pp": 0.484832663154192,
+        "full_cost_usd": 1757.7064000000007,
+        "savings_vs_full_fraction": 0.36489656282159766
+      },
+      {
+        "agent": 20,
+        "name": "o4-mini",
+        "ours_cost_usd": 94.13392037037039,
+        "uniform_cost_usd": 123.68737222222224,
+        "savings_fraction": 0.23893669435190845,
+        "ours_mae_pp": 0.2954824974293893,
+        "uniform_mae_pp": 0.43631182151496817,
+        "full_cost_usd": 148.18669999999997,
+        "savings_vs_full_fraction": 0.364761342479653
+      }
+    ]
+  },
+  "baselines": {
+    "11": {
+      "fraction": 0.1,
+      "means": {
+        "Fluid": {
+          "mae": 5.17808490057776,
+          "tau": 0.6164589007035388
+        },
+        "ATLAS": {
+          "mae": 5.08082675869046,
+          "tau": 0.6917350815824626
+        },
+        "TITRATE": {
+          "mae": 3.945647613336246,
+          "tau": 0.6748540371632636
+        }
+      },
+      "paired_titrate_minus_baseline": {
+        "Fluid": {
+          "mae": {
+            "mean_difference": -1.2324372872415148,
+            "ci95": [
+              -1.8719705688622192,
+              -0.6066288906758021
+            ]
+          },
+          "tau": {
+            "mean_difference": 0.058395136459724856,
+            "ci95": [
+              -0.0025925925925925817,
+              0.1171760772568687
+            ]
+          }
+        },
+        "ATLAS": {
+          "mae": {
+            "mean_difference": -1.1351791453542142,
+            "ci95": [
+              -1.75668970715959,
+              -0.5019694610654174
+            ]
+          },
+          "tau": {
+            "mean_difference": -0.016881044419199118,
+            "ci95": [
+              -0.09889034851725625,
+              0.057141463592361066
+            ]
+          }
+        }
+      }
+    },
+    "22": {
+      "fraction": 0.2,
+      "means": {
+        "Fluid": {
+          "mae": 3.5012408355270312,
+          "tau": 0.7191424889898701
+        },
+        "ATLAS": {
+          "mae": 4.0148932381429905,
+          "tau": 0.7228461926935738
+        },
+        "TITRATE": {
+          "mae": 2.8890593505352498,
+          "tau": 0.8385577408669675
+        }
+      },
+      "paired_titrate_minus_baseline": {
+        "Fluid": {
+          "mae": {
+            "mean_difference": -0.6121814849917813,
+            "ci95": [
+              -1.1747991065200145,
+              -0.12759410096273327
+            ]
+          },
+          "tau": {
+            "mean_difference": 0.11941525187709716,
+            "ci95": [
+              0.042222222222222223,
+              0.20370760351914963
+            ]
+          }
+        },
+        "ATLAS": {
+          "mae": {
+            "mean_difference": -1.1258338876077416,
+            "ci95": [
+              -1.5362867492227223,
+              -0.7122777617645255
+            ]
+          },
+          "tau": {
+            "mean_difference": 0.11571154817339346,
+            "ci95": [
+              0.04475642968012028,
+              0.1911111111111111
+            ]
+          }
+        }
+      }
+    }
+  },
+  "shift": [
+    {
+      "tag": "indep_verified",
+      "label": "Verified",
+      "n": 500,
+      "mode": "chrono",
+      "coverage": 94.98106060606061,
+      "tasks": 129.0462121212121
+    },
+    {
+      "tag": "indep_verified",
+      "label": "Verified",
+      "n": 500,
+      "mode": "top",
+      "coverage": 96.49621212121212,
+      "tasks": 108.49526515151516
+    },
+    {
+      "tag": "indep_lite",
+      "label": "Lite",
+      "n": 300,
+      "mode": "chrono",
+      "coverage": 95.95238095238093,
+      "tasks": 122.05000000000001
+    },
+    {
+      "tag": "indep_lite",
+      "label": "Lite",
+      "n": 300,
+      "mode": "top",
+      "coverage": 95.11111111111111,
+      "tasks": 128.77095238095237
+    },
+    {
+      "tag": "hal:corebench_hard",
+      "label": "CORE",
+      "n": 45,
+      "mode": "top",
+      "coverage": 90.6078431372549,
+      "tasks": 42.451470588235296
+    },
+    {
+      "tag": "hal:taubench_airline",
+      "label": "tau",
+      "n": 50,
+      "mode": "top",
+      "coverage": 99.98611111111111,
+      "tasks": 49.99583333333333
+    }
+  ]
+}

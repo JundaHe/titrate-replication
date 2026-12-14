@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+.venv/
+data/external/
+data/*/summary_embeddings.pt

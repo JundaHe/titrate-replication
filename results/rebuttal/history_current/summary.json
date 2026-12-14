@@ -1,0 +1,267 @@
+{
+  "indep_verified": {
+    "label": "SWE-bench Verified",
+    "tasks": 50,
+    "full_history": 130,
+    "smallest_tested_history": 15,
+    "sizes": {
+      "5": {
+        "mae_points": 4.7618376877839586,
+        "delta_points": 2.4213623717406505,
+        "delta_ci": [
+          1.8466876737642475,
+          2.997598353218159
+        ],
+        "within_half_point": false
+      },
+      "15": {
+        "mae_points": 2.5431369139852738,
+        "delta_points": 0.20266159794196525,
+        "delta_ci": [
+          0.0785813716318417,
+          0.3215162891176133
+        ],
+        "within_half_point": true
+      },
+      "20": {
+        "mae_points": 2.4567906320899877,
+        "delta_points": 0.11631531604667843,
+        "delta_ci": [
+          0.0029445899052168217,
+          0.22322935836347083
+        ],
+        "within_half_point": true
+      },
+      "30": {
+        "mae_points": 2.34159200568996,
+        "delta_points": 0.0011166896466510738,
+        "delta_ci": [
+          -0.09248990883117086,
+          0.09839038050857679
+        ],
+        "within_half_point": true
+      },
+      "130": {
+        "mae_points": 2.340475316043309,
+        "delta_points": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "within_half_point": true
+      }
+    }
+  },
+  "indep_lite": {
+    "label": "SWE-bench Lite",
+    "tasks": 30,
+    "full_history": 63,
+    "smallest_tested_history": 20,
+    "sizes": {
+      "5": {
+        "mae_points": 4.529094215902739,
+        "delta_points": 2.1528346726752625,
+        "delta_ci": [
+          1.7641049166160554,
+          2.5509277945884867
+        ],
+        "within_half_point": false
+      },
+      "15": {
+        "mae_points": 2.785206752369865,
+        "delta_points": 0.4089472091423898,
+        "delta_ci": [
+          0.20209768240912765,
+          0.6195388165465381
+        ],
+        "within_half_point": false
+      },
+      "20": {
+        "mae_points": 2.5926434394041435,
+        "delta_points": 0.21638389617666895,
+        "delta_ci": [
+          0.062098755791190986,
+          0.3637754573260987
+        ],
+        "within_half_point": true
+      },
+      "30": {
+        "mae_points": 2.4307554504364313,
+        "delta_points": 0.05449590720895637,
+        "delta_ci": [
+          -0.06796927996574988,
+          0.18151098927565626
+        ],
+        "within_half_point": true
+      },
+      "63": {
+        "mae_points": 2.3762595432274747,
+        "delta_points": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "within_half_point": true
+      }
+    }
+  },
+  "hal:corebench_hard": {
+    "label": "CORE-bench Hard",
+    "tasks": 4,
+    "full_history": 49,
+    "smallest_tested_history": 49,
+    "sizes": {
+      "5": {
+        "mae_points": 10.162809837579767,
+        "delta_points": 3.255008121449309,
+        "delta_ci": [
+          1.9927880619059584,
+          4.789949670857429
+        ],
+        "within_half_point": false
+      },
+      "15": {
+        "mae_points": 7.972327458812273,
+        "delta_points": 1.0645257426818138,
+        "delta_ci": [
+          0.6961410031999287,
+          1.4611181772603477
+        ],
+        "within_half_point": false
+      },
+      "20": {
+        "mae_points": 7.42034305523274,
+        "delta_points": 0.5125413391022848,
+        "delta_ci": [
+          -0.03955937990227323,
+          1.0844563129998241
+        ],
+        "within_half_point": false
+      },
+      "30": {
+        "mae_points": 7.5762477643093495,
+        "delta_points": 0.6684460481788933,
+        "delta_ci": [
+          0.20825608892059275,
+          1.1587379710676604
+        ],
+        "within_half_point": false
+      },
+      "49": {
+        "mae_points": 6.907801716130456,
+        "delta_points": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "within_half_point": true
+      }
+    }
+  },
+  "hal:taubench_airline": {
+    "label": "\u03c4-bench airline",
+    "tasks": 5,
+    "full_history": 35,
+    "smallest_tested_history": 35,
+    "sizes": {
+      "5": {
+        "mae_points": 9.240418399036773,
+        "delta_points": 1.6626380265626226,
+        "delta_ci": [
+          0.7499475689097729,
+          2.610233126631246
+        ],
+        "within_half_point": false
+      },
+      "15": {
+        "mae_points": 8.065818059028663,
+        "delta_points": 0.48803768655451185,
+        "delta_ci": [
+          -0.15669205739644754,
+          1.1578217056450997
+        ],
+        "within_half_point": false
+      },
+      "20": {
+        "mae_points": 7.345168748744384,
+        "delta_points": -0.23261162372976812,
+        "delta_ci": [
+          -0.8347816689651447,
+          0.4014332008374875
+        ],
+        "within_half_point": true
+      },
+      "30": {
+        "mae_points": 7.891613589711166,
+        "delta_points": 0.3138332172370133,
+        "delta_ci": [
+          -0.18025931551663732,
+          0.7885588375413592
+        ],
+        "within_half_point": false
+      },
+      "35": {
+        "mae_points": 7.577780372474152,
+        "delta_points": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "within_half_point": true
+      }
+    }
+  },
+  "tb2": {
+    "label": "Terminal-Bench 2.0",
+    "tasks": 9,
+    "full_history": 95,
+    "smallest_tested_history": 15,
+    "sizes": {
+      "5": {
+        "mae_points": 7.8973680360298895,
+        "delta_points": 3.4711954193943724,
+        "delta_ci": [
+          2.6948035318397956,
+          4.273557429502377
+        ],
+        "within_half_point": false
+      },
+      "15": {
+        "mae_points": 4.480793739782277,
+        "delta_points": 0.05462112314675814,
+        "delta_ci": [
+          -0.2413129855937143,
+          0.35038507342661973
+        ],
+        "within_half_point": true
+      },
+      "20": {
+        "mae_points": 4.38272191682305,
+        "delta_points": -0.04345069981246901,
+        "delta_ci": [
+          -0.3331721381170992,
+          0.24557946704440106
+        ],
+        "within_half_point": true
+      },
+      "30": {
+        "mae_points": 4.214698514775944,
+        "delta_points": -0.21147410185957446,
+        "delta_ci": [
+          -0.4575097985377798,
+          0.0471001591570964
+        ],
+        "within_half_point": true
+      },
+      "95": {
+        "mae_points": 4.42617261663552,
+        "delta_points": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "within_half_point": true
+      }
+    }
+  }
+}

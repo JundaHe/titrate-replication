@@ -1,0 +1,107 @@
+{
+ "split": "indep_test_lofo",
+ "fold": 0,
+ "train_models": [
+  {
+   "folder": "20240402_sweagent_claude3opus",
+   "name": "SWE-agent + Claude 3 Opus"
+  },
+  {
+   "folder": "20240402_sweagent_gpt4",
+   "name": "SWE-agent + GPT 4 (1106)"
+  },
+  {
+   "folder": "20240509_amazon-q-developer-agent-20240430-dev",
+   "name": "Amazon Q Developer Agent (v20240430-dev)"
+  },
+  {
+   "folder": "20240615_appmap-navie_gpt4o",
+   "name": "AppMap Navie + GPT 4o (2024-05-13)"
+  },
+  {
+   "folder": "20240617_factory_code_droid",
+   "name": "Factory Code Droid"
+  },
+  {
+   "folder": "20240620_sweagent_claude3.5sonnet",
+   "name": "SWE-agent + Claude 3.5 Sonnet"
+  },
+  {
+   "folder": "20240628_autocoderover-v20240620",
+   "name": "AutoCodeRover (v20240620) + GPT 4o (2024-05-13)"
+  },
+  {
+   "folder": "20240721_amazon-q-developer-agent-20240719-dev",
+   "name": "Amazon Q Developer Agent (v20240719-dev)"
+  },
+  {
+   "folder": "20240728_sweagent_gpt4o",
+   "name": "SWE-agent + GPT 4o (2024-05-13)"
+  },
+  {
+   "folder": "20240820_honeycomb",
+   "name": "Honeycomb"
+  },
+  {
+   "folder": "20241103_OpenHands-CodeAct-2.1-sonnet-20241022",
+   "name": "OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022)"
+  },
+  {
+   "folder": "20241121_autocoderover-v2.0-claude-3-5-sonnet-20241022",
+   "name": "AutoCodeRover-v2.0 (Claude-3.5-Sonnet-20241022)"
+  },
+  {
+   "folder": "20250131_amazon-q-developer-agent-20241202-dev",
+   "name": "Amazon Q Developer Agent (v20241202-dev)"
+  },
+  {
+   "folder": "20250227_sweagent-claude-3-7-20250219",
+   "name": "SWE-agent 1.0 (Claude 3.7 Sonnet)"
+  },
+  {
+   "folder": "20250522_amazon-q-developer-agent-20250405-dev",
+   "name": "Amazon Q Developer Agent (v20250405-dev)"
+  },
+  {
+   "folder": "20250605_atlassian-rovo-dev",
+   "name": "Atlassian Rovo Dev (2025-06-05)"
+  },
+  {
+   "folder": "20251027_salesforce_SAGE",
+   "name": "Salesforce AI Research SAGE (bash-only)"
+  },
+  {
+   "folder": "20251219_sonar-foundation-agent_claude-opus-4-5",
+   "name": "Sonar Foundation Agent + Claude 4.5 Opus"
+  }
+ ],
+ "test_models": [
+  {
+   "folder": "20231010_rag_claude2",
+   "name": "RAG + Claude 2"
+  },
+  {
+   "folder": "20231010_rag_gpt35",
+   "name": "RAG + ChatGPT 3.5"
+  },
+  {
+   "folder": "20231010_rag_swellama13b",
+   "name": "RAG + SWE-Llama 13B"
+  },
+  {
+   "folder": "20231010_rag_swellama7b",
+   "name": "RAG + SWE-Llama 7B"
+  },
+  {
+   "folder": "20240402_rag_claude3opus",
+   "name": "RAG + Claude 3 Opus"
+  },
+  {
+   "folder": "20240402_rag_gpt4",
+   "name": "RAG + GPT 4 (1106)"
+  }
+ ],
+ "n_train": 18,
+ "n_test": 6,
+ "test_family": "rag"
+}

@@ -1,0 +1,258 @@
+{
+  "protocol": "Original 30 rerun splits/paths; cost = count * agent-task mean reported USD. Complete task-cost vectors and positive total cost required. No costs used for selection. Primary aggregation averages within model over splits, then equally across eligible models.",
+  "eligible_models": 14,
+  "eligible_test_occurrences": 111,
+  "task_cost_sha256": "ed2f9ae9a2ef1374d330422f23f9f180440d4d8393a5aeb0403fb40ece3c7ab0",
+  "max_original_mae_difference": 0.0,
+  "table": [
+    {
+      "arm": "uniform+model",
+      "runs": 108,
+      "n_test_occurrences": 111,
+      "mae_pp": 1.7508260895050165,
+      "mean_cost_usd": 196.34966428571425
+    },
+    {
+      "arm": "ours",
+      "runs": 108,
+      "n_test_occurrences": 111,
+      "mae_pp": 1.7508260895050165,
+      "mean_cost_usd": 196.34966428571425
+    },
+    {
+      "arm": "uniform+model",
+      "runs": 162,
+      "n_test_occurrences": 111,
+      "mae_pp": 1.3778082924313484,
+      "mean_cost_usd": 294.8501392913832
+    },
+    {
+      "arm": "ours",
+      "runs": 162,
+      "n_test_occurrences": 111,
+      "mae_pp": 0.9855441105084782,
+      "mean_cost_usd": 271.6560892618757
+    },
+    {
+      "arm": "uniform+model",
+      "runs": 216,
+      "n_test_occurrences": 111,
+      "mae_pp": 0.8620888818598712,
+      "mean_cost_usd": 392.6993285714285
+    },
+    {
+      "arm": "ours",
+      "runs": 216,
+      "n_test_occurrences": 111,
+      "mae_pp": 0.5454892460549181,
+      "mean_cost_usd": 367.0400993302663
+    },
+    {
+      "arm": "uniform+model",
+      "runs": 259,
+      "n_test_occurrences": 111,
+      "mae_pp": 0.6375251706007911,
+      "mean_cost_usd": 469.88901780899323
+    },
+    {
+      "arm": "ours",
+      "runs": 259,
+      "n_test_occurrences": 111,
+      "mae_pp": 0.19669888768987628,
+      "mean_cost_usd": 441.25156625937547
+    },
+    {
+      "arm": "uniform+model",
+      "runs": 270,
+      "n_test_occurrences": 111,
+      "mae_pp": 0.5661215147256257,
+      "mean_cost_usd": 488.4990184067025
+    },
+    {
+      "arm": "ours",
+      "runs": 270,
+      "n_test_occurrences": 111,
+      "mae_pp": 0.12250382225131586,
+      "mean_cost_usd": 464.40587422648116
+    }
+  ],
+  "comparison": {
+    "ours_runs": 216,
+    "uniform_runs": 270,
+    "ours_mae_pp": 0.5454892460549181,
+    "uniform_mae_pp": 0.5661215147256257,
+    "mean_paired_mae_difference_pp": -0.020632268670707565,
+    "paired_mae_difference_ci95_pp": [
+      -0.17267040119682117,
+      0.1556787287727341
+    ],
+    "mean_relative_cost_saving": 0.2537125272676252,
+    "model_bootstrap_cost_saving_ci95": [
+      0.24138358595712373,
+      0.26505843300811704
+    ],
+    "pooled_cost_saving": 0.24863697673864094,
+    "full_evaluation_runs": 324,
+    "mean_full_cost_usd": 589.0489928571429,
+    "mean_relative_cost_saving_vs_full": 0.38053595144954067,
+    "pooled_cost_saving_vs_full": 0.3768937664251615,
+    "ours_mean_cost_usd": 367.0400993302663,
+    "uniform_mean_cost_usd": 488.4990184067025
+  },
+  "per_model": [
+    {
+      "agent": 0,
+      "name": "claude-4-sonnet-0514",
+      "ours_cost_usd": 938.2387708333333,
+      "uniform_cost_usd": 1252.93545,
+      "savings_fraction": 0.2511675115958022,
+      "ours_mae_pp": 0.3685327178375969,
+      "uniform_mae_pp": 0.7668282213510798,
+      "full_cost_usd": 1516.1579999999997,
+      "savings_vs_full_fraction": 0.38117348532716677
+    },
+    {
+      "agent": 1,
+      "name": "claude-4.5-haiku-1001",
+      "ours_cost_usd": 712.0967714285713,
+      "uniform_cost_usd": 955.2710333333332,
+      "savings_fraction": 0.25456048955679833,
+      "ours_mae_pp": 1.2262987702665618,
+      "uniform_mae_pp": 0.4371518721211602,
+      "full_cost_usd": 1147.4633000000003,
+      "savings_vs_full_fraction": 0.37941651691294087
+    },
+    {
+      "agent": 2,
+      "name": "claude-4.5-opus",
+      "ours_cost_usd": 895.4845399999998,
+      "uniform_cost_usd": 1182.9750933333335,
+      "savings_fraction": 0.24302333578575674,
+      "ours_mae_pp": 0.558514649627111,
+      "uniform_mae_pp": 0.4553723176131652,
+      "full_cost_usd": 1419.3000000000004,
+      "savings_vs_full_fraction": 0.36906606073416504
+    },
+    {
+      "agent": 3,
+      "name": "claude-4.5-sonnet-0929",
+      "ours_cost_usd": 721.1791095238093,
+      "uniform_cost_usd": 975.4121095238095,
+      "savings_fraction": 0.2606416277978292,
+      "ours_mae_pp": 1.1957698802451726,
+      "uniform_mae_pp": 0.7303249492631233,
+      "full_cost_usd": 1166.6057,
+      "savings_vs_full_fraction": 0.381814172925943
+    },
+    {
+      "agent": 6,
+      "name": "gemini-2.5-flash",
+      "ours_cost_usd": 8.927037499999999,
+      "uniform_cost_usd": 11.167352083333332,
+      "savings_fraction": 0.2006128728292611,
+      "ours_mae_pp": 0.5933565133436353,
+      "uniform_mae_pp": 0.6218498440024127,
+      "full_cost_usd": 13.20875,
+      "savings_vs_full_fraction": 0.32415728210466555
+    },
+    {
+      "agent": 7,
+      "name": "gemini-2.5-pro",
+      "ours_cost_usd": 139.50386111111115,
+      "uniform_cost_usd": 182.54560555555557,
+      "savings_fraction": 0.23578625359647554,
+      "ours_mae_pp": 0.33136135761657837,
+      "uniform_mae_pp": 0.5914257821067372,
+      "full_cost_usd": 223.68630000000005,
+      "savings_vs_full_fraction": 0.37634150544261713
+    },
+    {
+      "agent": 8,
+      "name": "gemini-3-pro-preview",
+      "ours_cost_usd": 250.16300833333332,
+      "uniform_cost_usd": 349.4173208333333,
+      "savings_fraction": 0.2840566468293161,
+      "ours_mae_pp": 0.8280897952957077,
+      "uniform_mae_pp": 0.6196648423417078,
+      "full_cost_usd": 418.68039999999996,
+      "savings_vs_full_fraction": 0.40249649056097836
+    },
+    {
+      "agent": 9,
+      "name": "glm-4.6",
+      "ours_cost_usd": 127.99475000000004,
+      "uniform_cost_usd": 175.7319,
+      "savings_fraction": 0.27164760638222174,
+      "ours_mae_pp": 0.6134912874113024,
+      "uniform_mae_pp": 0.7943582615345433,
+      "full_cost_usd": 213.4702,
+      "savings_vs_full_fraction": 0.4004092842935453
+    },
+    {
+      "agent": 12,
+      "name": "gpt-5-mini",
+      "ours_cost_usd": 45.64336833333333,
+      "uniform_cost_usd": 62.741045,
+      "savings_fraction": 0.27251182486148695,
+      "ours_mae_pp": 0.33126942829560996,
+      "uniform_mae_pp": 0.5355018539252487,
+      "full_cost_usd": 75.17229999999998,
+      "savings_vs_full_fraction": 0.39281665808637833
+    },
+    {
+      "agent": 15,
+      "name": "grok-4-fast",
+      "ours_cost_usd": 24.7440641025641,
+      "uniform_cost_usd": 34.1770641025641,
+      "savings_fraction": 0.2760038127234077,
+      "ours_mae_pp": 0.33764805304042655,
+      "uniform_mae_pp": 0.6939056213070985,
+      "full_cost_usd": 41.59019999999999,
+      "savings_vs_full_fraction": 0.40505061041870183
+    },
+    {
+      "agent": 16,
+      "name": "grok-code-fast-1",
+      "ours_cost_usd": 29.659731944444445,
+      "uniform_cost_usd": 41.411206944444444,
+      "savings_fraction": 0.283775235427581,
+      "ours_mae_pp": 0.40937949486003467,
+      "uniform_mae_pp": 0.3375723699348063,
+      "full_cost_usd": 49.74144999999999,
+      "savings_vs_full_fraction": 0.4037220076124751
+    },
+    {
+      "agent": 18,
+      "name": "minimax-m2",
+      "ours_cost_usd": 34.467080952380954,
+      "uniform_cost_usd": 46.05114285714286,
+      "savings_fraction": 0.25154776159838854,
+      "ours_mae_pp": 0.1574094429517412,
+      "uniform_mae_pp": 0.4206007859885163,
+      "full_cost_usd": 55.71620000000001,
+      "savings_vs_full_fraction": 0.38138134057274276
+    },
+    {
+      "agent": 19,
+      "name": "o3",
+      "ours_cost_usd": 1116.3253761904762,
+      "uniform_cost_usd": 1445.4625619047622,
+      "savings_fraction": 0.22770370841052057,
+      "ours_mae_pp": 0.39024555654798604,
+      "uniform_mae_pp": 0.484832663154192,
+      "full_cost_usd": 1757.7064000000007,
+      "savings_vs_full_fraction": 0.36489656282159766
+    },
+    {
+      "agent": 20,
+      "name": "o4-mini",
+      "ours_cost_usd": 94.13392037037039,
+      "uniform_cost_usd": 123.68737222222224,
+      "savings_fraction": 0.23893669435190845,
+      "ours_mae_pp": 0.2954824974293893,
+      "uniform_mae_pp": 0.43631182151496817,
+      "full_cost_usd": 148.18669999999997,
+      "savings_vs_full_fraction": 0.364761342479653
+    }
+  ]
+}

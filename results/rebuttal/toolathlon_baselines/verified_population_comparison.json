@@ -1,0 +1,20 @@
+{
+  "random": {
+    "mean_tasks": 137.65102272727273,
+    "coverage": 0.967121212121212,
+    "distinct_test_agents": 174
+  },
+  "top": {
+    "mean_tasks": 108.49526515151516,
+    "coverage": 0.9649621212121212,
+    "distinct_test_agents": 44
+  },
+  "interpretation": "Different held-out populations and different training pools, not a controlled comparison of shift on the same agents. Strongest-quarter agents have higher scores; lower average task-outcome variance can contribute to fewer samples but does not identify the cause of the entire task-count difference.",
+  "score_diagnostic": {
+    "random_mean_score": 0.5328818181818182,
+    "top_mean_score": 0.7381363636363636,
+    "random_mean_within_agent_outcome_variance": 0.21176930303030303,
+    "top_mean_within_agent_outcome_variance": 0.19261790909090912
+  },
+  "source_sha256": "699cca743670888900388d2ce5b1218f4f296a116dcc9b95cbdde612f344a75b"
+}

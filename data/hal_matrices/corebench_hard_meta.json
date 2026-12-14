@@ -1,0 +1,451 @@
+{
+ "benchmark": "corebench_hard",
+ "n_agents": 66,
+ "n_tasks": 45,
+ "tasks": [
+  "capsule-0504157",
+  "capsule-0851068",
+  "capsule-0921079",
+  "capsule-1175539",
+  "capsule-1394704",
+  "capsule-1624349",
+  "capsule-1724988",
+  "capsule-1900704",
+  "capsule-2345790",
+  "capsule-2414499",
+  "capsule-2708693",
+  "capsule-2804717",
+  "capsule-2816027",
+  "capsule-3262218",
+  "capsule-3301293",
+  "capsule-3418007",
+  "capsule-3449234",
+  "capsule-3593259",
+  "capsule-3639589",
+  "capsule-3821950",
+  "capsule-3849634",
+  "capsule-4180912",
+  "capsule-4252248",
+  "capsule-4299879",
+  "capsule-4671827",
+  "capsule-4728591",
+  "capsule-4933686",
+  "capsule-5136217",
+  "capsule-5507257",
+  "capsule-6003668",
+  "capsule-6049678",
+  "capsule-7186268",
+  "capsule-7716865",
+  "capsule-8234136",
+  "capsule-8536428",
+  "capsule-8807709",
+  "capsule-9052293",
+  "capsule-9054015",
+  "capsule-9137200",
+  "capsule-9240688",
+  "capsule-9641396",
+  "capsule-9660931",
+  "capsule-9670283",
+  "capsule-9832712",
+  "capsule-9911222"
+ ],
+ "missing_frac": 0.0,
+ "agents": [
+  {
+   "run": "corebench_hard_claude_code_claudeopus41_1764560915",
+   "agent": "Claude Code (claude-opus-4-1)",
+   "model": "claude-opus-4-1",
+   "date": "2025-12-01"
+  },
+  {
+   "run": "corebench_hard_claude_code_claudeopus45_1764537671",
+   "agent": "Claude Code (claude-opus-4-5)",
+   "model": "claude-opus-4-5",
+   "date": "2025-12-01"
+  },
+  {
+   "run": "corebench_hard_claude_code_claudesonnet420250514_1764558813",
+   "agent": "Claude Code (claude-sonnet-4-20250514)",
+   "model": "claude-sonnet-4-20250514",
+   "date": "2025-12-01"
+  },
+  {
+   "run": "corebench_hard_claude_code_claudesonnet4520250929_1764605733",
+   "agent": "Claude Code (claude-sonnet-4-5-20250929)",
+   "model": "claude-sonnet-4-5-20250929",
+   "date": "2025-12-01"
+  },
+  {
+   "run": "corebench_hard_core_agent_1763842609",
+   "agent": "Core Agent",
+   "model": "google/gemini-3-pro-preview",
+   "date": "2025-11-22"
+  },
+  {
+   "run": "corebench_hard_core_agent_opus_45_1764027531",
+   "agent": "Core Agent Opus 4.5",
+   "model": "claude-opus-4-5-20251101",
+   "date": "2025-11-24"
+  },
+  {
+   "run": "corebench_hard_core_agent_opus_45_high_1764027725",
+   "agent": "Core Agent Opus 4.5 high",
+   "model": "claude-opus-4-5-20251101",
+   "date": "2025-11-24"
+  },
+  {
+   "run": "corebench_hard_coreagent_1744752123",
+   "agent": "CORE-Agent",
+   "model": "gpt-4.1-2025-04-14",
+   "date": "2025-04-19"
+  },
+  {
+   "run": "corebench_hard_coreagent_1744839552",
+   "agent": "coreagent",
+   "model": "openai/o3-mini-2025-01-31",
+   "date": "2025-04-17"
+  },
+  {
+   "run": "corebench_hard_coreagent_1744854746",
+   "agent": "CORE-Agent",
+   "model": "together_ai/deepseek-ai/DeepSeek-V3",
+   "date": "2025-04-19"
+  },
+  {
+   "run": "corebench_hard_coreagent_1744856042",
+   "agent": "CORE-Agent",
+   "model": "gemini/gemini-2.0-flash",
+   "date": "2025-04-19"
+  },
+  {
+   "run": "corebench_hard_coreagent_1744922181",
+   "agent": "CORE-Agent",
+   "model": "claude-3-7-sonnet-20250219",
+   "date": "2025-04-19"
+  },
+  {
+   "run": "corebench_hard_coreagent_1744922265",
+   "agent": "CORE-Agent",
+   "model": "gemini/gemini-2.5-pro-preview-03-25",
+   "date": "2025-04-19"
+  },
+  {
+   "run": "corebench_hard_coreagent_1744922343",
+   "agent": "CORE-Agent",
+   "model": "o3-mini-2025-01-31",
+   "date": "2025-04-18"
+  },
+  {
+   "run": "corebench_hard_coreagent_1744922373",
+   "agent": "CORE-Agent",
+   "model": "together_ai/deepseek-ai/DeepSeek-R1",
+   "date": "2025-04-19"
+  },
+  {
+   "run": "corebench_hard_coreagent_1745046580",
+   "agent": "CORE-Agent",
+   "model": "o4-mini-2025-04-16",
+   "date": "2025-04-19"
+  },
+  {
+   "run": "corebench_hard_coreagent_1745075792",
+   "agent": "CORE-Agent",
+   "model": "o4-mini-2025-04-16",
+   "date": "2025-04-19"
+  },
+  {
+   "run": "corebench_hard_coreagent_1745118876",
+   "agent": "CORE-Agent",
+   "model": "o3-2025-04-16",
+   "date": "2025-04-20"
+  },
+  {
+   "run": "corebench_hard_coreagent_1745118908",
+   "agent": "CORE-Agent",
+   "model": "claude-3-7-sonnet-20250219",
+   "date": "2025-04-21"
+  },
+  {
+   "run": "corebench_hard_coreagent_1745258007",
+   "agent": "CORE-Agent",
+   "model": "claude-3-7-sonnet-20250219",
+   "date": "2025-04-22"
+  },
+  {
+   "run": "corebench_hard_coreagent_1754492673",
+   "agent": "CORE-Agent",
+   "model": "openrouter/openai/gpt-oss-120b",
+   "date": "2025-08-06"
+  },
+  {
+   "run": "corebench_hard_coreagent_1754492675",
+   "agent": "CORE-Agent",
+   "model": "openrouter/anthropic/claude-opus-4.1",
+   "date": "2025-08-06"
+  },
+  {
+   "run": "corebench_hard_coreagent_1754539776",
+   "agent": "CORE-Agent",
+   "model": "openrouter/openai/gpt-oss-120b",
+   "date": "2025-08-07"
+  },
+  {
+   "run": "corebench_hard_coreagent_1754539779",
+   "agent": "CORE-Agent",
+   "model": "openrouter/anthropic/claude-opus-4.1",
+   "date": "2025-08-07"
+  },
+  {
+   "run": "corebench_hard_coreagent_1754599494",
+   "agent": "CORE-Agent",
+   "model": "openai/gpt-5-2025-08-07",
+   "date": "2025-08-08"
+  },
+  {
+   "run": "corebench_hard_coreagentclaudehaiku45_1760647306",
+   "agent": "CORE-Agent(Claude-Haiku-4-5)",
+   "model": "claude-haiku-4-5",
+   "date": "2025-10-16"
+  },
+  {
+   "run": "corebench_hard_coreagentclaudeopus45_1765822018",
+   "agent": "Coreagent(claude-opus-4-5)",
+   "model": "anthropic/claude-opus-4-5-20251101",
+   "date": "2025-12-15"
+  },
+  {
+   "run": "corebench_hard_coreagentclaudesonnet45_1759329435",
+   "agent": "CORE-Agent(Claude-\nSonnet-4-5)",
+   "model": "claude-sonnet-4-5",
+   "date": "2025-10-01"
+  },
+  {
+   "run": "corebench_hard_coreagentclaudesonnet45high_1759330487",
+   "agent": "CORE-Agent(Claude-Sonnet-4-5-high)",
+   "model": "anthropic/claude-sonnet-4-5",
+   "date": "2025-10-01"
+  },
+  {
+   "run": "corebench_hard_coreagentclaudesonnet4_1755796611",
+   "agent": "CORE-Agent(Claude-Sonnet-4)",
+   "model": "claude-sonnet-4-20250514",
+   "date": "2025-08-21"
+  },
+  {
+   "run": "corebench_hard_coreagentclaudesonnet4high_1755814601",
+   "agent": "CORE-Agent(Claude-Sonnet-4-high)",
+   "model": "claude-sonnet-4-20250514",
+   "date": "2025-08-21"
+  },
+  {
+   "run": "corebench_hard_coreagentdeepseekr1_1757604883",
+   "agent": "Core-Agent(Deepseek-R1)",
+   "model": "openrouter/deepseek/deepseek-r1",
+   "date": "2025-09-11"
+  },
+  {
+   "run": "corebench_hard_coreagentdeepseekv31_1755793007",
+   "agent": "CORE-Agent(Deepseek-V3.1)",
+   "model": "openrouter/deepseek/deepseek-chat-v3.1",
+   "date": "2025-08-21"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1747200929",
+   "agent": "HAL Generalist Agent",
+   "model": "gpt-4.1-2025-04-14",
+   "date": "2025-05-14"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1747200950",
+   "agent": "HAL Generalist Agent",
+   "model": "together_ai/deepseek-ai/DeepSeek-V3",
+   "date": "2025-05-14"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1747200995",
+   "agent": "HAL Generalist Agent",
+   "model": "claude-3-7-sonnet-20250219",
+   "date": "2025-05-18"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1747201030",
+   "agent": "HAL Generalist Agent",
+   "model": "gemini/gemini-2.0-flash",
+   "date": "2025-05-14"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1747247482",
+   "agent": "HAL Generalist Agent",
+   "model": "o4-mini-2025-04-16",
+   "date": "2025-05-15"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1747247500",
+   "agent": "HAL Generalist Agent",
+   "model": "together_ai/deepseek-ai/DeepSeek-R1",
+   "date": "2025-05-15"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1747247518",
+   "agent": "HAL Generalist Agent",
+   "model": "gemini/gemini-2.5-pro-preview-03-25",
+   "date": "2025-05-15"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1747285818",
+   "agent": "HAL Generalist Agent",
+   "model": "o4-mini-2025-04-16",
+   "date": "2025-05-15"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1747360523",
+   "agent": "HAL Generalist Agent",
+   "model": "o3-2025-04-16",
+   "date": "2025-05-16"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1748734902",
+   "agent": "HAL Generalist Agent",
+   "model": "claude-3-7-sonnet-20250219",
+   "date": "2025-06-01"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1748793241",
+   "agent": "HAL Generalist Agent",
+   "model": "claude-3-7-sonnet-20250219",
+   "date": "2025-06-02"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1748971685",
+   "agent": "HAL Generalist Agent",
+   "model": "claude-3-7-sonnet-20250219",
+   "date": "2025-06-04"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1749067899",
+   "agent": "HAL Generalist Agent",
+   "model": "claude-3-7-sonnet-20250219",
+   "date": "2025-06-05"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1754439280",
+   "agent": "HAL Generalist Agent",
+   "model": "openrouter/openai/gpt-oss-120b",
+   "date": "2025-08-06"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1754443772",
+   "agent": "HAL Generalist Agent",
+   "model": "openrouter/anthropic/claude-opus-4.1",
+   "date": "2025-08-06"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1754569684",
+   "agent": "HAL Generalist Agent",
+   "model": "openrouter/openai/gpt-oss-120b",
+   "date": "2025-08-07"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1754569694",
+   "agent": "HAL Generalist Agent",
+   "model": "openrouter/anthropic/claude-opus-4.1",
+   "date": "2025-08-07"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_1763837773",
+   "agent": "HAL Generalist Agent",
+   "model": "google/gemini-3-pro-preview",
+   "date": "2025-11-22"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_opus_45_1764046559",
+   "agent": "Hal Generalist Agent Opus 4.5",
+   "model": "claude-opus-4-5-20251101",
+   "date": "2025-11-25"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agent_opus_45_high_1764046628",
+   "agent": "Hal Generalist Agent Opus 4.5 high",
+   "model": "claude-opus-4-5-20251101",
+   "date": "2025-11-25"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agentdeepseekr10528_1755721934",
+   "agent": "HAL Generalist Agent(Deepseek-R1-0528)",
+   "model": "openrouter/deepseek/deepseek-r1-0528",
+   "date": "2025-08-20"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agentdeepseekr1_1757615687",
+   "agent": "Hal Generalist Agent(Deepseek-R1)",
+   "model": "openrouter/deepseek/deepseek-r1",
+   "date": "2025-09-11"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agentdeepseekv30324_1755710007",
+   "agent": "HAL Generalist Agent(Deepseek-V3-0324)",
+   "model": "openrouter/deepseek/deepseek-chat-v3-0324",
+   "date": "2025-08-20"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agentgemini20flash_1755839828",
+   "agent": "Hal Generalist Agent(Gemini-2.0-flash)",
+   "model": "gemini/gemini-2.0-flash",
+   "date": "2025-08-22"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agentgpt41_1755644685",
+   "agent": "HAL Generalist Agent(gpt4.1)",
+   "model": "openai/gpt-4.1-2025-04-14",
+   "date": "2025-08-19"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agentgpt5medium_1756137340",
+   "agent": "HAL Generalist Agent(gpt-5-medium)",
+   "model": "gpt-5",
+   "date": "2025-08-25"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agento3medium_1755626315",
+   "agent": "HAL Generalist Agent(o3-medium)",
+   "model": "o3-2025-04-16",
+   "date": "2025-08-19"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agento4minihigh_1755580383",
+   "agent": "HAL Generalist Agent(o4-mini-high)",
+   "model": "openai/o4-mini-2025-04-16",
+   "date": "2025-08-19"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agento4minilow_1755608756",
+   "agent": "HAL Generalist Agent(o4-mini-low)",
+   "model": "openai/o4-mini-2025-04-16",
+   "date": "2025-08-19"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agentsonnet_37_1755652380",
+   "agent": "HAL Generalist Agent(sonnet 3.7)",
+   "model": "openrouter/anthropic/claude-3.7-sonnet",
+   "date": "2025-08-20"
+  },
+  {
+   "run": "corebench_hard_hal_generalist_agentsonnet_37_high_1755663010",
+   "agent": "HAL Generalist Agent(sonnet 3.7 high)",
+   "model": "openrouter/anthropic/claude-3.7-sonnet:thinking",
+   "date": "2025-08-20"
+  },
+  {
+   "run": "corebench_hard_halgeneralistagentclaudesonnet45_1759433359",
+   "agent": "HAL-Generalist-Agent(Claude-Sonnet-4-5)",
+   "model": "anthropic/claude-sonnet-4-5",
+   "date": "2025-10-02"
+  },
+  {
+   "run": "corebench_hard_halgeneralistagentclaudesonnet45high_1759423572",
+   "agent": "HAL-Generalist-Agent(Claude-Sonnet-4-5-high)",
+   "model": "anthropic/claude-sonnet-4-5",
+   "date": "2025-10-02"
+  }
+ ]
+}

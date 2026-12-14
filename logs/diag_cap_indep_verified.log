@@ -1,0 +1,1 @@
+indep_verified K=50: ours(cap) 0.903  ours(no cap) 0.899  Fluid 0.895 | cap−Fluid +0.008 [0.003 0.013]  nocap−Fluid +0.004 [-0.     0.008]

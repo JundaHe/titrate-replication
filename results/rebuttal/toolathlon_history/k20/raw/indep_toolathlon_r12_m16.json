@@ -1,0 +1,60 @@
+{
+ "tag": "indep_toolathlon",
+ "rep": 12,
+ "history": 16,
+ "full_history": 16,
+ "tasks": 22,
+ "train": [
+  7,
+  17,
+  18,
+  3,
+  8,
+  16,
+  9,
+  21,
+  0,
+  13,
+  4,
+  10,
+  5,
+  15,
+  11,
+  14
+ ],
+ "test": [
+  19,
+  2,
+  6,
+  12,
+  1,
+  20
+ ],
+ "lambda_cert": 10.0,
+ "lambda_pred": 3.0,
+ "lambda_cert_source": {
+  "path": "results/cert_eval_nocap_v11/indep_toolathlon_r00-30.json",
+  "sha256": "8fb294c6cbaa03b2ebd8b90f5bee0e25bde1ff8f32a383fd59d1a285951692a5"
+ },
+ "prediction": [
+  0.19294349116687678,
+  0.467517906042399,
+  0.02957580576434646,
+  0.17418787750783726,
+  0.20227329784982065,
+  0.1373992563946771
+ ],
+ "truth": [
+  0.16975308641975306,
+  0.4351851851851852,
+  0.037037037037037035,
+  0.14506172839506173,
+  0.2623456790123457,
+  0.14814814814814814
+ ],
+ "mae_points": 2.7155296484299956,
+ "archive_check": {
+  "path": "results/score_pred_v12/indep_toolathlon.json",
+  "max_error": 0.0
+ }
+}

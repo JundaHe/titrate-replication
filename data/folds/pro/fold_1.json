@@ -1,0 +1,86 @@
+{
+  "fold": 1,
+  "split": "model",
+  "grouped": false,
+  "n_models": 14,
+  "n_train": 10,
+  "n_test": 4,
+  "train_agents": [
+    6,
+    7,
+    9,
+    3,
+    5,
+    2,
+    4,
+    12,
+    1,
+    8
+  ],
+  "test_agents": [
+    0,
+    11,
+    13,
+    10
+  ],
+  "train_models": [
+    {
+      "folder": "gemini-2-5-pro-preview-paper",
+      "name": "gemini-2-5-pro-preview-paper"
+    },
+    {
+      "folder": "glm-4p5-10222025",
+      "name": "glm-4p5-10222025"
+    },
+    {
+      "folder": "gpt-5-250-turns-10132025",
+      "name": "gpt-5-250-turns-10132025"
+    },
+    {
+      "folder": "claude-opus-4-1-paper",
+      "name": "claude-opus-4-1-paper"
+    },
+    {
+      "folder": "gemini-2-5-pro-preview-250-turns-debug-oct22",
+      "name": "gemini-2-5-pro-preview-250-turns-debug-oct22"
+    },
+    {
+      "folder": "claude-4sonnet-10132025",
+      "name": "claude-4sonnet-10132025"
+    },
+    {
+      "folder": "claude-sonnet-4-paper",
+      "name": "claude-sonnet-4-paper"
+    },
+    {
+      "folder": "gptoss-paper",
+      "name": "gptoss-paper"
+    },
+    {
+      "folder": "claude-45sonnet-10132025",
+      "name": "claude-45sonnet-10132025"
+    },
+    {
+      "folder": "gpt-4o-paper",
+      "name": "gpt-4o-paper"
+    }
+  ],
+  "test_models": [
+    {
+      "folder": "claude-45haiku-10222025",
+      "name": "claude-45haiku-10222025"
+    },
+    {
+      "folder": "gpt-5-high-paper",
+      "name": "gpt-5-high-paper"
+    },
+    {
+      "folder": "kimi-paper",
+      "name": "kimi-paper"
+    },
+    {
+      "folder": "gpt-5-codex-debug-oct22",
+      "name": "gpt-5-codex-debug-oct22"
+    }
+  ]
+}

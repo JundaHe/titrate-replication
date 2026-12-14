@@ -1,0 +1,342 @@
+{
+ "benchmark": "taubench_airline",
+ "n_agents": 47,
+ "n_tasks": 50,
+ "tasks": [
+  "0",
+  "1",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "2",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "3",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39",
+  "4",
+  "40",
+  "41",
+  "42",
+  "43",
+  "44",
+  "45",
+  "46",
+  "47",
+  "48",
+  "49",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "missing_frac": 0.0,
+ "agents": [
+  {
+   "run": "taubench_airline_1743961943",
+   "agent": "TAU-bench FewShot (gpt-4o-2024-11-20)",
+   "model": "gpt-4o-2024-11-20",
+   "date": "2025-04-06"
+  },
+  {
+   "run": "taubench_airline_1743969279",
+   "agent": "TAU-bench FewShot (o3-mini-2025-01-31)",
+   "model": "o3-mini-2025-01-31",
+   "date": "2025-04-06"
+  },
+  {
+   "run": "taubench_airline_1743970420",
+   "agent": "TAU-bench FewShot (o3-mini-2025-01-31 low)",
+   "model": "o3-mini-2025-01-31",
+   "date": "2025-04-06"
+  },
+  {
+   "run": "taubench_airline_1743994890",
+   "agent": "TAU-bench FewShot (claude-3-7-sonnet-20250219)",
+   "model": "claude-3-7-sonnet-20250219",
+   "date": "2025-04-07"
+  },
+  {
+   "run": "taubench_airline_1744000536",
+   "agent": "TAU-bench FewShot (claude-3-7-sonnet-20250219)",
+   "model": "claude-3-7-sonnet-20250219",
+   "date": "2025-04-07"
+  },
+  {
+   "run": "taubench_airline_hal_generalist_agent_claude37sonnet20250219_1746038671",
+   "agent": "HAL Generalist Agent (claude-3-7-sonnet-20250219)",
+   "model": "claude-3-7-sonnet-20250219",
+   "date": "2025-04-30"
+  },
+  {
+   "run": "taubench_airline_hal_generalist_agent_claude37sonnet20250219_high_1746060636",
+   "agent": "HAL Generalist Agent (claude-3-7-sonnet-20250219 high)",
+   "model": "claude-3-7-sonnet-20250219",
+   "date": "2025-05-01"
+  },
+  {
+   "run": "taubench_airline_hal_generalist_agent_deepseekaideepseekr1_1744655092",
+   "agent": "HAL Generalist Agent (deepseek-ai/DeepSeek-R1)",
+   "model": "together_ai/deepseek-ai/DeepSeek-R1",
+   "date": "2025-04-14"
+  },
+  {
+   "run": "taubench_airline_hal_generalist_agent_deepseekaideepseekv3_1745263676",
+   "agent": "HAL Generalist Agent (deepseek-ai/DeepSeek-V3)",
+   "model": "together_ai/deepseek-ai/DeepSeek-V3",
+   "date": "2025-04-21"
+  },
+  {
+   "run": "taubench_airline_hal_generalist_agent_gemini20flash_1746038655",
+   "agent": "HAL Generalist Agent (gemini-2.0-flash)",
+   "model": "gemini/gemini-2.0-flash",
+   "date": "2025-04-30"
+  },
+  {
+   "run": "taubench_airline_hal_generalist_agent_gpt4120250414_1745167124",
+   "agent": "HAL Generalist Agent (gpt-4.1-2025-04-14)",
+   "model": "gpt-4.1-2025-04-14",
+   "date": "2025-04-20"
+  },
+  {
+   "run": "taubench_airline_hal_generalist_agent_o320250416_medium_1753774187",
+   "agent": "HAL Generalist Agent (o3-2025-04-16 medium)",
+   "model": "o3-2025-04-16",
+   "date": "2025-07-29"
+  },
+  {
+   "run": "taubench_airline_hal_generalist_agent_o4mini20250416_high_1745167079",
+   "agent": "HAL Generalist Agent (o4-mini-2025-04-16 high)",
+   "model": "o4-mini-2025-04-16",
+   "date": "2025-04-20"
+  },
+  {
+   "run": "taubench_airline_hal_generalist_agent_o4mini20250416_low_1745166691",
+   "agent": "HAL Generalist Agent (o4-mini-2025-04-16 low)",
+   "model": "o4-mini-2025-04-16",
+   "date": "2025-04-20"
+  },
+  {
+   "run": "taubench_airline_hal_generalist_claudeopus420250514_1754320139",
+   "agent": "HAL Generalist (claude-opus-4-20250514)",
+   "model": "claude-opus-4-20250514",
+   "date": "2025-08-04"
+  },
+  {
+   "run": "taubench_airline_hal_generalist_high_reasoning___gpt5_1754597451",
+   "agent": "HAL Generalist High Reasoning \n  (gpt-5)",
+   "model": "gpt-5",
+   "date": "2025-08-07"
+  },
+  {
+   "run": "taubench_airline_hal_generalist_high_reasoning_claudeopus41_1754432004",
+   "agent": "HAL Generalist High Reasoning (claude-opus-4.1)",
+   "model": "openrouter/anthropic/claude-opus-4.1",
+   "date": "2025-08-05"
+  },
+  {
+   "run": "taubench_airline_hal_generalist_high_reasoning_claudeopus420250514_1754320160",
+   "agent": "HAL Generalist High Reasoning (claude-opus-4-20250514)",
+   "model": "claude-opus-4-20250514",
+   "date": "2025-08-04"
+  },
+  {
+   "run": "taubench_airline_hal_generalist_minimal_reasoning_gpt5_1754595798",
+   "agent": "HAL Generalist Minimal Reasoning (gpt-5)",
+   "model": "gpt-5",
+   "date": "2025-08-07"
+  },
+  {
+   "run": "taubench_airline_hal_generalist_no_reasoning_claudeopus41_1754431985",
+   "agent": "HAL Generalist No Reasoning (claude-opus-4.1)",
+   "model": "openrouter/anthropic/claude-opus-4.1",
+   "date": "2025-08-05"
+  },
+  {
+   "run": "taubench_airline_taubench_few_shot_claudeopus420250514_1754083314",
+   "agent": "TauBench Few Shot (claude-opus-4-20250514)",
+   "model": "claude-opus-4-20250514",
+   "date": "2025-08-01"
+  },
+  {
+   "run": "taubench_airline_taubench_few_shot_high_reasoning_claudeopus420250514_1754083292",
+   "agent": "TauBench Few Shot High Reasoning (claude-opus-4-20250514)",
+   "model": "claude-opus-4-20250514",
+   "date": "2025-08-01"
+  },
+  {
+   "run": "taubench_airline_taubench_fewshot_deepseekaideepseekr1_1745101169",
+   "agent": "TAU-bench FewShot (deepseek-ai/DeepSeek-R1)",
+   "model": "together_ai/deepseek-ai/DeepSeek-R1",
+   "date": "2025-04-19"
+  },
+  {
+   "run": "taubench_airline_taubench_fewshot_deepseekaideepseekv3_1745101128",
+   "agent": "TAU-bench FewShot (deepseek-ai/DeepSeek-V3)",
+   "model": "together_ai/deepseek-ai/DeepSeek-V3",
+   "date": "2025-04-19"
+  },
+  {
+   "run": "taubench_airline_taubench_fewshot_gemini20flash_1750877603",
+   "agent": "TAU-bench FewShot (gemini-2.0-flash)",
+   "model": "gemini-2.0-flash",
+   "date": "2025-06-25"
+  },
+  {
+   "run": "taubench_airline_taubench_fewshot_gpt4120250414_1745112637",
+   "agent": "TAU-bench FewShot (gpt-4.1-2025-04-14)",
+   "model": "gpt-4.1-2025-04-14",
+   "date": "2025-04-20"
+  },
+  {
+   "run": "taubench_airline_taubench_fewshot_high_reasoning_claudeopus41_1754432663",
+   "agent": "TauBench FewShot High Reasoning (claude-opus-4.1)",
+   "model": "openrouter/anthropic/claude-opus-4.1",
+   "date": "2025-08-05"
+  },
+  {
+   "run": "taubench_airline_taubench_fewshot_high_reasoning_gpt5_1754595988",
+   "agent": "TauBench Few-Shot High Reasoning (gpt-5)",
+   "model": "gpt-5",
+   "date": "2025-08-07"
+  },
+  {
+   "run": "taubench_airline_taubench_fewshot_minimal_reasoning_gpt5_1754596041",
+   "agent": "TauBench Few-Shot Minimal Reasoning (gpt-5)",
+   "model": "gpt-5",
+   "date": "2025-08-08"
+  },
+  {
+   "run": "taubench_airline_taubench_fewshot_no_reasoning_claudeopus41_1754432664",
+   "agent": "TauBench FewShot No Reasoning (claude-opus-4.1)",
+   "model": "openrouter/anthropic/claude-opus-4.1",
+   "date": "2025-08-05"
+  },
+  {
+   "run": "taubench_airline_taubench_fewshot_o320250403_1744728447",
+   "agent": "TAU-bench FewShot (o3-2025-04-03)",
+   "model": "o3-2025-04-03",
+   "date": "2025-04-15"
+  },
+  {
+   "run": "taubench_airline_taubench_fewshot_o320250416_medium_1753770065",
+   "agent": "TAU-bench FewShot (o3-2025-04-16 medium)",
+   "model": "o3-2025-04-16",
+   "date": "2025-07-29"
+  },
+  {
+   "run": "taubench_airline_taubench_fewshot_o3mini20250131_high_1744743428",
+   "agent": "taubench_fewshot_o3mini20250131_high",
+   "model": "o3-mini-2025-01-31",
+   "date": "2025-04-15"
+  },
+  {
+   "run": "taubench_airline_taubench_fewshot_o4mini20250416_high_1745112675",
+   "agent": "TAU-bench FewShot (o4-mini-2025-04-16 high)",
+   "model": "o4-mini-2025-04-16",
+   "date": "2025-04-20"
+  },
+  {
+   "run": "taubench_airline_taubench_fewshot_o4mini20250416_low_1745099803",
+   "agent": "TAU-bench FewShot (o4-mini-2025-04-16 low)",
+   "model": "o4-mini-2025-04-16",
+   "date": "2025-04-19"
+  },
+  {
+   "run": "taubench_airline_taubench_toolcalling_claude37sonnet_1760379497",
+   "agent": "Taubench ToolCalling (claude-3.7-sonnet)",
+   "model": "anthropic/claude-3.7-sonnet",
+   "date": "2025-10-13"
+  },
+  {
+   "run": "taubench_airline_taubench_toolcalling_claude37sonnet_high_1760999140",
+   "agent": "Taubench ToolCalling (claude-3.7-sonnet high)",
+   "model": "anthropic/claude-3.7-sonnet",
+   "date": "2025-10-20"
+  },
+  {
+   "run": "taubench_airline_taubench_toolcalling_claudeopus41_1760380824",
+   "agent": "Taubench ToolCalling (claude-opus-4.1)",
+   "model": "anthropic/claude-opus-4.1",
+   "date": "2025-10-13"
+  },
+  {
+   "run": "taubench_airline_taubench_toolcalling_claudeopus41_high_1761000598",
+   "agent": "Taubench ToolCalling (claude-opus-4.1 high)",
+   "model": "anthropic/claude-opus-4.1",
+   "date": "2025-10-20"
+  },
+  {
+   "run": "taubench_airline_taubench_toolcalling_deepseekr1_1760382872",
+   "agent": "Taubench ToolCalling (deepseek-r1)",
+   "model": "deepseek/deepseek-r1",
+   "date": "2025-10-13"
+  },
+  {
+   "run": "taubench_airline_taubench_toolcalling_deepseekv3_1760385714",
+   "agent": "Taubench ToolCalling (deepseek-v3)",
+   "model": "deepseek/deepseek-chat",
+   "date": "2025-10-13"
+  },
+  {
+   "run": "taubench_airline_taubench_toolcalling_gemini20flash001_1760387340",
+   "agent": "Taubench ToolCalling (gemini-2.0-flash-001)",
+   "model": "google/gemini-2.0-flash-001",
+   "date": "2025-10-13"
+  },
+  {
+   "run": "taubench_airline_taubench_toolcalling_gpt4120250414_1760371184",
+   "agent": "Taubench ToolCalling (gpt-4.1-2025-04-14)",
+   "model": "openai/gpt-4.1-2025-04-14",
+   "date": "2025-10-13"
+  },
+  {
+   "run": "taubench_airline_taubench_toolcalling_gpt520250807_1760996356",
+   "agent": "Taubench ToolCalling (gpt-5-2025-08-07)",
+   "model": "openai/gpt-5-2025-08-07",
+   "date": "2025-10-20"
+  },
+  {
+   "run": "taubench_airline_taubench_toolcalling_o320250416_1760994863",
+   "agent": "Taubench ToolCalling (o3-2025-04-16)",
+   "model": "openai/o3-2025-04-16",
+   "date": "2025-10-20"
+  },
+  {
+   "run": "taubench_airline_taubench_toolcalling_o4mini20250416_high_1760993011",
+   "agent": "Taubench ToolCalling (o4-mini-2025-04-16 high)",
+   "model": "openai/o4-mini-2025-04-16",
+   "date": "2025-10-20"
+  },
+  {
+   "run": "taubench_airline_taubench_toolcalling_o4mini20250416_low_1760991692",
+   "agent": "Taubench ToolCalling (o4-mini-2025-04-16 low)",
+   "model": "openai/o4-mini-2025-04-16",
+   "date": "2025-10-20"
+  }
+ ]
+}

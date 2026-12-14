@@ -1,0 +1,8 @@
+budgetcert/core/method_v10.py:12: RuntimeWarning: overflow encountered in exp
+  z = a[None, :] * (th[:, None] - b[None, :]); P = 1 / (1 + np.exp(-z)); W = (P * (1 - P)).clip(1e-3)
+indep_lite@chrono random rep 0 done (26s) lam=100.0 lam_cert=30.0 eps=0.04: K=58 hit=0.90 eps=0.03: K=76 hit=0.81 eps=0.02: K=129 hit=0.90
+indep_lite@chrono random rep 1 done (28s) lam=100.0 lam_cert=10.0 eps=0.04: K=54 hit=0.76 eps=0.03: K=73 hit=0.71 eps=0.02: K=112 hit=0.76
+indep_lite@chrono random rep 2 done (31s) lam=30.0 lam_cert=100.0 eps=0.04: K=56 hit=0.81 eps=0.03: K=80 hit=0.86 eps=0.02: K=116 hit=0.90
+indep_lite@chrono random rep 3 done (34s) lam=100.0 lam_cert=30.0 eps=0.04: K=64 hit=0.95 eps=0.03: K=84 hit=0.86 eps=0.02: K=128 hit=0.81
+indep_lite@chrono random rep 4 done (36s) lam=100.0 lam_cert=30.0 eps=0.04: K=59 hit=0.86 eps=0.03: K=88 hit=0.76 eps=0.02: K=131 hit=0.71
+indep_lite@chrono random rep 5 done (39s) lam=10.0 lam_cert=100.0 eps=0.04: K=70 hit=1.00 eps=0.03: K=100 hit=0.76 eps=0.02: K=131 hit=0.76

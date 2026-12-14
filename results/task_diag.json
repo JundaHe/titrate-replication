@@ -1,0 +1,259 @@
+{
+ "SWE-bench Verified": {
+  "n_agents": 174,
+  "n_tasks": 500,
+  "const_all": 0,
+  "const_none": 26,
+  "a_q": [
+   0.9551102526624596,
+   1.4999350561198277,
+   1.877027642401872
+  ],
+  "b_q": [
+   -2.1138964792479373,
+   -0.26984162171107084,
+   4.4411536870179535
+  ],
+  "info_top10": 0.23043758930665972,
+  "info_top20": 0.4200416312075349,
+  "info_zero": 0.072,
+  "repo_difficulty": {
+   "scikit-learn": -0.8762050459551988,
+   "pytest-dev": -0.255161051532099,
+   "django": 0.3556654862719571,
+   "pydata": 0.5841807460767973,
+   "sympy": 0.6947323015593331,
+   "matplotlib": 1.0558132190003169,
+   "sphinx-doc": 1.1802638377299297,
+   "astropy": 1.5777083699606778,
+   "pylint-dev": 3.9994940995713053
+  },
+  "resid_corr_within_repo": 0.007903141211831971,
+  "resid_corr_between_repo": 0.0002952054649059383,
+  "scaffold_dif": {
+   "epam": {
+    "n_agents": 6,
+    "n_tasks_big": 66,
+    "null_mean": 53.36,
+    "null_sd": 11.383192288047612,
+    "p": 0.1362126245847176,
+    "max_task": "django__django-15103",
+    "max_val": -0.5014198575039736
+   },
+   "mini-swe-agent": {
+    "n_agents": 40,
+    "n_tasks_big": 9,
+    "null_mean": 0.10333333333333333,
+    "null_sd": 0.3356420050523408,
+    "p": 0.0033222591362126247,
+    "max_task": "pylint-dev__pylint-7277",
+    "max_val": -0.6037131076698128
+   },
+   "tools": {
+    "n_agents": 5,
+    "n_tasks_big": 72,
+    "null_mean": 66.05333333333333,
+    "null_sd": 14.337264577162394,
+    "p": 0.3488372093023256,
+    "max_task": "sympy__sympy-15017",
+    "max_val": -0.5426356665357218
+   },
+   "rag": {
+    "n_agents": 6,
+    "n_tasks_big": 56,
+    "null_mean": 53.403333333333336,
+    "null_sd": 10.567906867282451,
+    "p": 0.4152823920265781,
+    "max_task": "pydata__xarray-4629",
+    "max_val": -0.4062386171130345
+   },
+   "agentless": {
+    "n_agents": 5,
+    "n_tasks_big": 108,
+    "null_mean": 69.18,
+    "null_sd": 12.533725171179823,
+    "p": 0.0033222591362126247,
+    "max_task": "sphinx-doc__sphinx-8475",
+    "max_val": -0.6126340084962677
+   },
+   "openhands": {
+    "n_agents": 11,
+    "n_tasks_big": 35,
+    "null_mean": 18.533333333333335,
+    "null_sd": 5.51502996869061,
+    "p": 0.009966777408637873,
+    "max_task": "psf__requests-1142",
+    "max_val": -0.5101274046614982
+   },
+   "swe-agent": {
+    "n_agents": 11,
+    "n_tasks_big": 33,
+    "null_mean": 18.746666666666666,
+    "null_sd": 5.6168634980347845,
+    "p": 0.016611295681063124,
+    "max_task": "sphinx-doc__sphinx-8595",
+    "max_val": -0.4554063367977443
+   }
+  },
+  "aging": {
+   "early_rate": 0.3167441860465116,
+   "late_rate": 0.6929767441860465,
+   "solved_by_90pct_late": 236,
+   "unsolved_by_all_late": 32
+  }
+ },
+ "SWE-bench Lite": {
+  "n_agents": 84,
+  "n_tasks": 300,
+  "const_all": 0,
+  "const_none": 35,
+  "a_q": [
+   0.9663014217330302,
+   1.176788945937108,
+   1.4392706904892107
+  ],
+  "b_q": [
+   -1.4261523910674767,
+   1.2157049403033318,
+   11.300919383821247
+  ],
+  "info_top10": 0.24787020535058454,
+  "info_top20": 0.4495705568229294,
+  "info_zero": 0.11666666666666667,
+  "repo_difficulty": {
+   "django": 1.4434272119595728,
+   "scikit-learn": 1.4767862859524348,
+   "pytest-dev": 1.491497536660211,
+   "matplotlib": 2.0823834020100365,
+   "sympy": 3.580277889961511,
+   "sphinx-doc": 3.5902279638178003
+  },
+  "resid_corr_within_repo": 0.007022774444970754,
+  "resid_corr_between_repo": 0.001662377236786084,
+  "scaffold_dif": {
+   "moatless": {
+    "n_agents": 5,
+    "n_tasks_big": 43,
+    "null_mean": 39.083333333333336,
+    "null_sd": 7.848336695688386,
+    "p": 0.33222591362126247,
+    "max_task": "django__django-11999",
+    "max_val": -0.46106406002119227
+   },
+   "rag": {
+    "n_agents": 6,
+    "n_tasks_big": 15,
+    "null_mean": 31.663333333333334,
+    "null_sd": 7.1004686856260095,
+    "p": 1.0,
+    "max_task": "sympy__sympy-13480",
+    "max_val": -0.3424674555712408
+   },
+   "agentless": {
+    "n_agents": 7,
+    "n_tasks_big": 41,
+    "null_mean": 25.933333333333334,
+    "null_sd": 6.2409044928510875,
+    "p": 0.016611295681063124,
+    "max_task": "django__django-12453",
+    "max_val": -0.727111834309449
+   },
+   "swe-agent": {
+    "n_agents": 6,
+    "n_tasks_big": 38,
+    "null_mean": 32.266666666666666,
+    "null_sd": 6.845598748263166,
+    "p": 0.20930232558139536,
+    "max_task": "scikit-learn__scikit-learn-14087",
+    "max_val": 0.4992862915801519
+   }
+  },
+  "aging": {
+   "early_rate": 0.18015873015873016,
+   "late_rate": 0.44761904761904764,
+   "solved_by_90pct_late": 45,
+   "unsolved_by_all_late": 54
+  }
+ },
+ "Terminal-Bench 2.0": {
+  "n_agents": 127,
+  "n_tasks": 89,
+  "const_all": 0,
+  "const_none": 0,
+  "a_q": [
+   1.161678038378265,
+   1.579336743863664,
+   1.8469301298711192
+  ],
+  "b_q": [
+   -1.5239930550756193,
+   0.1430988287101029,
+   2.8268693787463492
+  ],
+  "info_top10": 0.1721506567973307,
+  "info_top20": 0.3376044832844978,
+  "info_zero": 0.0,
+  "scaffold_dif": {
+   "codex-cli": {
+    "n_agents": 7,
+    "n_tasks_big": 11,
+    "null_mean": 7.446666666666666,
+    "null_sd": 2.948528823366362,
+    "p": 0.15614617940199335,
+    "max_task": "kv-store-grpc",
+    "max_val": -0.39481104410515405
+   },
+   "mini-swe-agent": {
+    "n_agents": 13,
+    "n_tasks_big": 5,
+    "null_mean": 1.9933333333333334,
+    "null_sd": 1.534043313889438,
+    "p": 0.06312292358803986,
+    "max_task": "crack-7z-hash",
+    "max_val": -0.3881110106949546
+   },
+   "terminus-2": {
+    "n_agents": 32,
+    "n_tasks_big": 3,
+    "null_mean": 0.02,
+    "null_sd": 0.13999999999999999,
+    "p": 0.0033222591362126247,
+    "max_task": "openssl-selfsigned-cert",
+    "max_val": 0.22918411015687898
+   },
+   "claude-code": {
+    "n_agents": 5,
+    "n_tasks_big": 25,
+    "null_mean": 12.343333333333334,
+    "null_sd": 3.708385392893007,
+    "p": 0.006644518272425249,
+    "max_task": "openssl-selfsigned-cert",
+    "max_val": -0.7196148691431745
+   },
+   "openhands": {
+    "n_agents": 12,
+    "n_tasks_big": 11,
+    "null_mean": 2.42,
+    "null_sd": 1.5374004032782091,
+    "p": 0.0033222591362126247,
+    "max_task": "headless-terminal",
+    "max_val": -0.4912089881759995
+   },
+   "droid": {
+    "n_agents": 5,
+    "n_tasks_big": 15,
+    "null_mean": 12.06,
+    "null_sd": 3.339121640990836,
+    "p": 0.23255813953488372,
+    "max_task": "pytorch-model-recovery",
+    "max_val": -0.6003805908245946
+   }
+  },
+  "aging": {
+   "early_rate": 0.2587894164552374,
+   "late_rate": 0.6476984414642987,
+   "solved_by_90pct_late": 17,
+   "unsolved_by_all_late": 0
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+  "comparison": "identical repeat-aware score estimator; uniform+model versus ours; same first pass and recorded-attempt ordering",
+  "same_budget": {
+    "162": {
+      "uniform_same_estimator_mae": 1.3499189582620488,
+      "titrate_mae": 0.9331554558124856,
+      "difference": -0.4167635024495631,
+      "ci95": [
+        -0.5387258512868276,
+        -0.30369890282779316
+      ]
+    },
+    "216": {
+      "uniform_same_estimator_mae": 0.8847255916488045,
+      "titrate_mae": 0.5495734281239193,
+      "difference": -0.3351521635248851,
+      "ci95": [
+        -0.4288409876257213,
+        -0.2444025901132123
+      ]
+    },
+    "259": {
+      "uniform_same_estimator_mae": 0.6430369745679949,
+      "titrate_mae": 0.21763967142942822,
+      "difference": -0.4253973031385667,
+      "ci95": [
+        -0.49527536050728344,
+        -0.35661281386396976
+      ]
+    },
+    "270": {
+      "uniform_same_estimator_mae": 0.5634689840261242,
+      "titrate_mae": 0.131189493887354,
+      "difference": -0.43227949013877015,
+      "ci95": [
+        -0.4869589426341467,
+        -0.3764331441089478
+      ]
+    }
+  },
+  "matched_accuracy_observed": {
+    "titrate_runs": 216,
+    "uniform_runs": 270,
+    "runs_saved_fraction": 0.19999999999999996,
+    "titrate_mae": 0.5495734281239193,
+    "uniform_mae": 0.5634689840261242,
+    "difference_ci95": [
+      -0.087210780769326,
+      0.060033092533255984
+    ]
+  }
+}

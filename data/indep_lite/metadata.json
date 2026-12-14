@@ -1,0 +1,1293 @@
+{
+ "split": "indep_lite",
+ "encoder": "none",
+ "embed_dim": 384,
+ "n_agents": 84,
+ "n_items": 300,
+ "instance_ids": [
+  "astropy__astropy-12907",
+  "astropy__astropy-14182",
+  "astropy__astropy-14365",
+  "astropy__astropy-14995",
+  "astropy__astropy-6938",
+  "astropy__astropy-7746",
+  "django__django-10914",
+  "django__django-10924",
+  "django__django-11001",
+  "django__django-11019",
+  "django__django-11039",
+  "django__django-11049",
+  "django__django-11099",
+  "django__django-11133",
+  "django__django-11179",
+  "django__django-11283",
+  "django__django-11422",
+  "django__django-11564",
+  "django__django-11583",
+  "django__django-11620",
+  "django__django-11630",
+  "django__django-11742",
+  "django__django-11797",
+  "django__django-11815",
+  "django__django-11848",
+  "django__django-11905",
+  "django__django-11910",
+  "django__django-11964",
+  "django__django-11999",
+  "django__django-12113",
+  "django__django-12125",
+  "django__django-12184",
+  "django__django-12284",
+  "django__django-12286",
+  "django__django-12308",
+  "django__django-12453",
+  "django__django-12470",
+  "django__django-12497",
+  "django__django-12589",
+  "django__django-12700",
+  "django__django-12708",
+  "django__django-12747",
+  "django__django-12856",
+  "django__django-12908",
+  "django__django-12915",
+  "django__django-12983",
+  "django__django-13028",
+  "django__django-13033",
+  "django__django-13158",
+  "django__django-13220",
+  "django__django-13230",
+  "django__django-13265",
+  "django__django-13315",
+  "django__django-13321",
+  "django__django-13401",
+  "django__django-13447",
+  "django__django-13448",
+  "django__django-13551",
+  "django__django-13590",
+  "django__django-13658",
+  "django__django-13660",
+  "django__django-13710",
+  "django__django-13757",
+  "django__django-13768",
+  "django__django-13925",
+  "django__django-13933",
+  "django__django-13964",
+  "django__django-14016",
+  "django__django-14017",
+  "django__django-14155",
+  "django__django-14238",
+  "django__django-14382",
+  "django__django-14411",
+  "django__django-14534",
+  "django__django-14580",
+  "django__django-14608",
+  "django__django-14667",
+  "django__django-14672",
+  "django__django-14730",
+  "django__django-14752",
+  "django__django-14787",
+  "django__django-14855",
+  "django__django-14915",
+  "django__django-14997",
+  "django__django-14999",
+  "django__django-15061",
+  "django__django-15202",
+  "django__django-15213",
+  "django__django-15252",
+  "django__django-15320",
+  "django__django-15347",
+  "django__django-15388",
+  "django__django-15400",
+  "django__django-15498",
+  "django__django-15695",
+  "django__django-15738",
+  "django__django-15781",
+  "django__django-15789",
+  "django__django-15790",
+  "django__django-15814",
+  "django__django-15819",
+  "django__django-15851",
+  "django__django-15902",
+  "django__django-15996",
+  "django__django-16041",
+  "django__django-16046",
+  "django__django-16139",
+  "django__django-16229",
+  "django__django-16255",
+  "django__django-16379",
+  "django__django-16400",
+  "django__django-16408",
+  "django__django-16527",
+  "django__django-16595",
+  "django__django-16816",
+  "django__django-16820",
+  "django__django-16873",
+  "django__django-16910",
+  "django__django-17051",
+  "django__django-17087",
+  "matplotlib__matplotlib-18869",
+  "matplotlib__matplotlib-22711",
+  "matplotlib__matplotlib-22835",
+  "matplotlib__matplotlib-23299",
+  "matplotlib__matplotlib-23314",
+  "matplotlib__matplotlib-23476",
+  "matplotlib__matplotlib-23562",
+  "matplotlib__matplotlib-23563",
+  "matplotlib__matplotlib-23913",
+  "matplotlib__matplotlib-23964",
+  "matplotlib__matplotlib-23987",
+  "matplotlib__matplotlib-24149",
+  "matplotlib__matplotlib-24265",
+  "matplotlib__matplotlib-24334",
+  "matplotlib__matplotlib-24970",
+  "matplotlib__matplotlib-25079",
+  "matplotlib__matplotlib-25311",
+  "matplotlib__matplotlib-25332",
+  "matplotlib__matplotlib-25433",
+  "matplotlib__matplotlib-25442",
+  "matplotlib__matplotlib-25498",
+  "matplotlib__matplotlib-26011",
+  "matplotlib__matplotlib-26020",
+  "mwaskom__seaborn-2848",
+  "mwaskom__seaborn-3010",
+  "mwaskom__seaborn-3190",
+  "mwaskom__seaborn-3407",
+  "pallets__flask-4045",
+  "pallets__flask-4992",
+  "pallets__flask-5063",
+  "psf__requests-1963",
+  "psf__requests-2148",
+  "psf__requests-2317",
+  "psf__requests-2674",
+  "psf__requests-3362",
+  "psf__requests-863",
+  "pydata__xarray-3364",
+  "pydata__xarray-4094",
+  "pydata__xarray-4248",
+  "pydata__xarray-4493",
+  "pydata__xarray-5131",
+  "pylint-dev__pylint-5859",
+  "pylint-dev__pylint-6506",
+  "pylint-dev__pylint-7080",
+  "pylint-dev__pylint-7114",
+  "pylint-dev__pylint-7228",
+  "pylint-dev__pylint-7993",
+  "pytest-dev__pytest-11143",
+  "pytest-dev__pytest-11148",
+  "pytest-dev__pytest-5103",
+  "pytest-dev__pytest-5221",
+  "pytest-dev__pytest-5227",
+  "pytest-dev__pytest-5413",
+  "pytest-dev__pytest-5495",
+  "pytest-dev__pytest-5692",
+  "pytest-dev__pytest-6116",
+  "pytest-dev__pytest-7168",
+  "pytest-dev__pytest-7220",
+  "pytest-dev__pytest-7373",
+  "pytest-dev__pytest-7432",
+  "pytest-dev__pytest-7490",
+  "pytest-dev__pytest-8365",
+  "pytest-dev__pytest-8906",
+  "pytest-dev__pytest-9359",
+  "scikit-learn__scikit-learn-10297",
+  "scikit-learn__scikit-learn-10508",
+  "scikit-learn__scikit-learn-10949",
+  "scikit-learn__scikit-learn-11040",
+  "scikit-learn__scikit-learn-11281",
+  "scikit-learn__scikit-learn-12471",
+  "scikit-learn__scikit-learn-13142",
+  "scikit-learn__scikit-learn-13241",
+  "scikit-learn__scikit-learn-13439",
+  "scikit-learn__scikit-learn-13496",
+  "scikit-learn__scikit-learn-13497",
+  "scikit-learn__scikit-learn-13584",
+  "scikit-learn__scikit-learn-13779",
+  "scikit-learn__scikit-learn-14087",
+  "scikit-learn__scikit-learn-14092",
+  "scikit-learn__scikit-learn-14894",
+  "scikit-learn__scikit-learn-14983",
+  "scikit-learn__scikit-learn-15512",
+  "scikit-learn__scikit-learn-15535",
+  "scikit-learn__scikit-learn-25500",
+  "scikit-learn__scikit-learn-25570",
+  "scikit-learn__scikit-learn-25638",
+  "scikit-learn__scikit-learn-25747",
+  "sphinx-doc__sphinx-10325",
+  "sphinx-doc__sphinx-10451",
+  "sphinx-doc__sphinx-11445",
+  "sphinx-doc__sphinx-7686",
+  "sphinx-doc__sphinx-7738",
+  "sphinx-doc__sphinx-7975",
+  "sphinx-doc__sphinx-8273",
+  "sphinx-doc__sphinx-8282",
+  "sphinx-doc__sphinx-8435",
+  "sphinx-doc__sphinx-8474",
+  "sphinx-doc__sphinx-8506",
+  "sphinx-doc__sphinx-8595",
+  "sphinx-doc__sphinx-8627",
+  "sphinx-doc__sphinx-8713",
+  "sphinx-doc__sphinx-8721",
+  "sphinx-doc__sphinx-8801",
+  "sympy__sympy-11400",
+  "sympy__sympy-11870",
+  "sympy__sympy-11897",
+  "sympy__sympy-12171",
+  "sympy__sympy-12236",
+  "sympy__sympy-12419",
+  "sympy__sympy-12454",
+  "sympy__sympy-12481",
+  "sympy__sympy-13031",
+  "sympy__sympy-13043",
+  "sympy__sympy-13146",
+  "sympy__sympy-13177",
+  "sympy__sympy-13437",
+  "sympy__sympy-13471",
+  "sympy__sympy-13480",
+  "sympy__sympy-13647",
+  "sympy__sympy-13773",
+  "sympy__sympy-13895",
+  "sympy__sympy-13915",
+  "sympy__sympy-13971",
+  "sympy__sympy-14024",
+  "sympy__sympy-14308",
+  "sympy__sympy-14317",
+  "sympy__sympy-14396",
+  "sympy__sympy-14774",
+  "sympy__sympy-14817",
+  "sympy__sympy-15011",
+  "sympy__sympy-15308",
+  "sympy__sympy-15345",
+  "sympy__sympy-15346",
+  "sympy__sympy-15609",
+  "sympy__sympy-15678",
+  "sympy__sympy-16106",
+  "sympy__sympy-16281",
+  "sympy__sympy-16503",
+  "sympy__sympy-16792",
+  "sympy__sympy-16988",
+  "sympy__sympy-17022",
+  "sympy__sympy-17139",
+  "sympy__sympy-17630",
+  "sympy__sympy-17655",
+  "sympy__sympy-18057",
+  "sympy__sympy-18087",
+  "sympy__sympy-18189",
+  "sympy__sympy-18199",
+  "sympy__sympy-18532",
+  "sympy__sympy-18621",
+  "sympy__sympy-18698",
+  "sympy__sympy-18835",
+  "sympy__sympy-19007",
+  "sympy__sympy-19254",
+  "sympy__sympy-19487",
+  "sympy__sympy-20049",
+  "sympy__sympy-20154",
+  "sympy__sympy-20212",
+  "sympy__sympy-20322",
+  "sympy__sympy-20442",
+  "sympy__sympy-20590",
+  "sympy__sympy-20639",
+  "sympy__sympy-21055",
+  "sympy__sympy-21171",
+  "sympy__sympy-21379",
+  "sympy__sympy-21612",
+  "sympy__sympy-21614",
+  "sympy__sympy-21627",
+  "sympy__sympy-21847",
+  "sympy__sympy-22005",
+  "sympy__sympy-22714",
+  "sympy__sympy-22840",
+  "sympy__sympy-23117",
+  "sympy__sympy-23191",
+  "sympy__sympy-23262",
+  "sympy__sympy-24066",
+  "sympy__sympy-24102",
+  "sympy__sympy-24152",
+  "sympy__sympy-24213",
+  "sympy__sympy-24909"
+ ],
+ "agents": [
+  {
+   "folder": "20231010_rag_claude2",
+   "name": "RAG + Claude 2",
+   "date": "20231010",
+   "family": "rag",
+   "agent_tag": "RAG baseline",
+   "model": [
+    "claude-2"
+   ],
+   "source": "results.json",
+   "rate": 0.03
+  },
+  {
+   "folder": "20231010_rag_gpt35",
+   "name": "RAG + ChatGPT 3.5",
+   "date": "20231010",
+   "family": "rag",
+   "agent_tag": "RAG baseline",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.0033333333333333335
+  },
+  {
+   "folder": "20231010_rag_swellama13b",
+   "name": "RAG + SWE-Llama 13B",
+   "date": "20231010",
+   "family": "rag",
+   "agent_tag": "RAG baseline",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.01
+  },
+  {
+   "folder": "20231010_rag_swellama7b",
+   "name": "RAG + SWE-Llama 7B",
+   "date": "20231010",
+   "family": "rag",
+   "agent_tag": "RAG baseline",
+   "model": [
+    "SWE-Llama"
+   ],
+   "source": "results.json",
+   "rate": 0.013333333333333334
+  },
+  {
+   "folder": "20240402_rag_claude3opus",
+   "name": "RAG + Claude 3 Opus",
+   "date": "20240402",
+   "family": "rag",
+   "agent_tag": "RAG baseline",
+   "model": [
+    "claude-3-opus-20240229"
+   ],
+   "source": "results.json",
+   "rate": 0.043333333333333335
+  },
+  {
+   "folder": "20240402_rag_gpt4",
+   "name": "RAG + GPT 4 (1106)",
+   "date": "20240402",
+   "family": "rag",
+   "agent_tag": "RAG baseline",
+   "model": [
+    "gpt-4-1106-preview"
+   ],
+   "source": "results.json",
+   "rate": 0.02666666666666667
+  },
+  {
+   "folder": "20240402_sweagent_claude3opus",
+   "name": "SWE-agent + Claude 3 Opus",
+   "date": "20240402",
+   "family": "swe-agent",
+   "agent_tag": "SWE-agent",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.11666666666666667
+  },
+  {
+   "folder": "20240402_sweagent_gpt4",
+   "name": "SWE-agent + GPT 4 (1106)",
+   "date": "20240402",
+   "family": "swe-agent",
+   "agent_tag": "SWE-agent",
+   "model": [
+    "gpt-4-1106-preview"
+   ],
+   "source": "results.json",
+   "rate": 0.18
+  },
+  {
+   "folder": "20240509_amazon-q-developer-agent-20240430-dev",
+   "name": "Amazon Q Developer Agent (v20240430-dev)",
+   "date": "20240509",
+   "family": "amazon-q",
+   "agent_tag": "Amazon Q Developer Agent",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.20333333333333334
+  },
+  {
+   "folder": "20240523_aider",
+   "name": "Aider + GPT 4o & Claude 3 Opus",
+   "date": "20240523",
+   "family": "codestory",
+   "agent_tag": "Aider",
+   "model": [
+    "claude-3-opus-20240229",
+    "gpt-4o-2024-08-06"
+   ],
+   "source": "results.json",
+   "rate": 0.2633333333333333
+  },
+  {
+   "folder": "20240524_opencsg_starship_gpt4",
+   "name": "OpenCSG StarShip CodeGenAgent + GPT 4 (0613)",
+   "date": "20240524",
+   "family": "opencsg",
+   "agent_tag": "OpenCSG StarShip CodeGenAgent",
+   "model": [
+    "gpt-4-0613"
+   ],
+   "source": "results.json",
+   "rate": 0.23666666666666666
+  },
+  {
+   "folder": "20240530_autocoderover-v20240408",
+   "name": "AutoCodeRover (v20240408) + GPT 4 (0125)",
+   "date": "20240530",
+   "family": "autocoderover",
+   "agent_tag": "AutoCodeRover",
+   "model": [
+    "gpt-4-0125-preview"
+   ],
+   "source": "results.json",
+   "rate": 0.19
+  },
+  {
+   "folder": "20240604_CodeR",
+   "name": "CodeR + GPT 4 (1106)",
+   "date": "20240604",
+   "family": "coder",
+   "agent_tag": "CodeR",
+   "model": [
+    "gpt-4-1106-preview"
+   ],
+   "source": "results.json",
+   "rate": 0.2833333333333333
+  },
+  {
+   "folder": "20240612_IBM_Research_Agent101",
+   "name": "IBM Research Agent-101",
+   "date": "20240612",
+   "family": "ibm",
+   "agent_tag": "IBM Research Agent-101",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.26666666666666666
+  },
+  {
+   "folder": "20240612_MASAI_gpt4o",
+   "name": "MASAI + GPT 4o (2024-05-13)",
+   "date": "20240612",
+   "family": "masai",
+   "agent_tag": "MASAI",
+   "model": [
+    "gpt-4o-2024-05-13"
+   ],
+   "source": "results.json",
+   "rate": 0.2733333333333333
+  },
+  {
+   "folder": "20240615_appmap-navie_gpt4o",
+   "name": "AppMap Navie + GPT 4o (2024-05-13)",
+   "date": "20240615",
+   "family": "appmap",
+   "agent_tag": "AppMap Navie",
+   "model": [
+    "gpt-4o-2024-05-13"
+   ],
+   "source": "results.json",
+   "rate": 0.21666666666666667
+  },
+  {
+   "folder": "20240617_factory_code_droid",
+   "name": "Factory Code Droid",
+   "date": "20240617",
+   "family": "factory",
+   "agent_tag": "Factory Code Droid",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.31333333333333335
+  },
+  {
+   "folder": "20240617_moatless_gpt4o",
+   "name": "Moatless Tools + GPT 4o (2024-05-13)",
+   "date": "20240617",
+   "family": "moatless",
+   "agent_tag": "Moatless Tools",
+   "model": [
+    "gpt-4o-2024-05-13"
+   ],
+   "source": "results.json",
+   "rate": 0.24666666666666667
+  },
+  {
+   "folder": "20240620_sweagent_claude3.5sonnet",
+   "name": "SWE-agent + Claude 3.5 Sonnet",
+   "date": "20240620",
+   "family": "swe-agent",
+   "agent_tag": "SWE-agent",
+   "model": [
+    "claude-3-5-sonnet-20241022"
+   ],
+   "source": "results.json",
+   "rate": 0.23
+  },
+  {
+   "folder": "20240621_autocoderover-v20240620",
+   "name": "AutoCodeRover (v20240620) + GPT 4o (2024-05-13)",
+   "date": "20240621",
+   "family": "autocoderover",
+   "agent_tag": "AutoCodeRover",
+   "model": [
+    "gpt-4o-2024-05-13"
+   ],
+   "source": "results.json",
+   "rate": 0.30666666666666664
+  },
+  {
+   "folder": "20240622_Lingma_Agent",
+   "name": "Alibaba Lingma Agent",
+   "date": "20240622",
+   "family": "lingma",
+   "agent_tag": "Alibaba Lingma Agent",
+   "model": [],
+   "source": "results.json",
+   "rate": 0.33
+  },
+  {
+   "folder": "20240623_moatless_claude35sonnet",
+   "name": "Moatless Tools + Claude 3.5 Sonnet",
+   "date": "20240623",
+   "family": "moatless",
+   "agent_tag": "Moatless Tools",
+   "model": [
+    "claude-3-5-sonnet-20241022"
+   ],
+   "source": "results.json",
+   "rate": 0.26666666666666666
+  },
+  {
+   "folder": "20240627_abanteai_mentatbot_gpt4o",
+   "name": "AbanteAI MentatBot + GPT 4o (2024-05-13)",
+   "date": "20240627",
+   "family": "abanteai",
+   "agent_tag": "AbanteAI MentatBot",
+   "model": [
+    "gpt-4o-2024-05-13"
+   ],
+   "source": "results.json",
+   "rate": 0.38
+  },
+  {
+   "folder": "20240630_agentless_gpt4o",
+   "name": "Agentless + GPT 4o (2024-05-13)",
+   "date": "20240630",
+   "family": "agentless",
+   "agent_tag": "Agentless",
+   "model": [
+    "gpt-4o-2024-05-13"
+   ],
+   "source": "results.json",
+   "rate": 0.2733333333333333
+  },
+  {
+   "folder": "20240702_codestory_aide_mixed",
+   "name": "CodeStory Aide + Mixed Models",
+   "date": "20240702",
+   "family": "codestory",
+   "agent_tag": "CodeStory Aide",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.43
+  },
+  {
+   "folder": "20240706_sima_gpt4o",
+   "name": "SIMA + GPT 4o (2024-05-13)",
+   "date": "20240706",
+   "family": "sima",
+   "agent_tag": "SIMA",
+   "model": [
+    "gpt-4o-2024-05-13"
+   ],
+   "source": "results.json",
+   "rate": 0.27666666666666667
+  },
+  {
+   "folder": "20240721_amazon-q-developer-agent-20240719-dev",
+   "name": "Amazon Q Developer Agent (v20240719-dev)",
+   "date": "20240721",
+   "family": "amazon-q",
+   "agent_tag": "Amazon Q Developer Agent",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.2966666666666667
+  },
+  {
+   "folder": "20240723_marscode-agent-dev",
+   "name": "Bytedance MarsCode Agent + GPT 4o (2024-05-13)",
+   "date": "20240723",
+   "family": "marscode",
+   "agent_tag": "Bytedance MarsCode Agent",
+   "model": [
+    "gpt-4o-2024-05-13"
+   ],
+   "source": "results.json",
+   "rate": 0.34
+  },
+  {
+   "folder": "20240725_opendevin_codeact_v1.8_claude35sonnet",
+   "name": "OpenHands + CodeAct v1.8",
+   "date": "20240725",
+   "family": "openhands",
+   "agent_tag": "OpenHands",
+   "model": [
+    "claude-3-5-sonnet-20241022"
+   ],
+   "source": "results.json",
+   "rate": 0.26666666666666666
+  },
+  {
+   "folder": "20240728_sweagent_gpt4o",
+   "name": "SWE-agent + GPT 4o (2024-05-13)",
+   "date": "20240728",
+   "family": "swe-agent",
+   "agent_tag": "SWE-agent",
+   "model": [
+    "gpt-4o-2024-05-13"
+   ],
+   "source": "results.json",
+   "rate": 0.18333333333333332
+  },
+  {
+   "folder": "20240806_SuperCoder2.0",
+   "name": "SuperCoder2.0",
+   "date": "20240806",
+   "family": "supercoder2.0",
+   "agent_tag": "SuperCoder2.0",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.34
+  },
+  {
+   "folder": "20240808_RepoGraph_gpt4o",
+   "name": "Agentless + RepoGraph + GPT-4o",
+   "date": "20240808",
+   "family": "agentless",
+   "agent_tag": "Agentless + RepoGraph",
+   "model": [
+    "gpt-4o-2024-08-06"
+   ],
+   "source": "results.json",
+   "rate": 0.2966666666666667
+  },
+  {
+   "folder": "20240811_gru",
+   "name": "Gru(2024-08-11)",
+   "date": "20240811",
+   "family": "gru",
+   "agent_tag": "Gru",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.3566666666666667
+  },
+  {
+   "folder": "20240820_honeycomb",
+   "name": "Honeycomb",
+   "date": "20240820",
+   "family": "honeycomb",
+   "agent_tag": "Honeycomb",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.38333333333333336
+  },
+  {
+   "folder": "20240828_autose_mixed",
+   "name": "Bytedance AutoSE (based on SWE-Agent) + GPT4/GPT4o Mixed (20240828)",
+   "date": "20240828",
+   "family": "autose",
+   "agent_tag": "Bytedance AutoSE",
+   "model": [
+    "gpt-4o-2024-08-06"
+   ],
+   "source": "results.json",
+   "rate": 0.21666666666666667
+  },
+  {
+   "folder": "20240829_Isoform",
+   "name": "Isoform",
+   "date": "20240829",
+   "family": "isoform",
+   "agent_tag": "Isoform",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.35
+  },
+  {
+   "folder": "20240908_infant_gpt4o",
+   "name": "AIGCode Infant-Coder(2024-08-30)",
+   "date": "20240908",
+   "family": "infant",
+   "agent_tag": "AIGCode Infant-Coder",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.3
+  },
+  {
+   "folder": "20240912_marscode-agent-dev",
+   "name": "Bytedance MarsCode Agent",
+   "date": "20240912",
+   "family": "marscode",
+   "agent_tag": "Bytedance MarsCode Agent",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.3933333333333333
+  },
+  {
+   "folder": "20240925_hyperagent_lite1",
+   "name": "HyperAgent",
+   "date": "20240925",
+   "family": "hyperagent",
+   "agent_tag": "HyperAgent",
+   "model": [
+    "gpt-4o-2024-08-06"
+   ],
+   "source": "results.json",
+   "rate": 0.25333333333333335
+  },
+  {
+   "folder": "20241016_IBM-SWE-1.0",
+   "name": "IBM AI Agent SWE-1.0 (with open LLMs)",
+   "date": "20241016",
+   "family": "ibm",
+   "agent_tag": "IBM AI Agent SWE-1.0",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.23666666666666666
+  },
+  {
+   "folder": "20241025_OpenHands-CodeAct-2.1-sonnet-20241022",
+   "name": "OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022)",
+   "date": "20241025",
+   "family": "openhands",
+   "agent_tag": "OpenHands",
+   "model": [
+    "claude-3-5-sonnet-20241022"
+   ],
+   "source": "results.json",
+   "rate": 0.4166666666666667
+  },
+  {
+   "folder": "20241028_agentless-1.5_gpt4o",
+   "name": "Agentless-1.5 + GPT 4o (2024-05-13)",
+   "date": "20241028",
+   "family": "agentless",
+   "agent_tag": "Agentless-1.5",
+   "model": [
+    "gpt-4o-2024-05-13"
+   ],
+   "source": "results.json",
+   "rate": 0.32
+  },
+  {
+   "folder": "20241030_composio_swekit",
+   "name": "Composio SWE-Kit (2024-10-30)",
+   "date": "20241030",
+   "family": "composio",
+   "agent_tag": "Composio SWE-Kit",
+   "model": [
+    "claude-3-5-sonnet-20241022",
+    "o1-mini"
+   ],
+   "source": "results.json",
+   "rate": 0.41
+  },
+  {
+   "folder": "20241111_codeshelltester_gpt4o",
+   "name": "CodeShellTester + GPT 4o (2024-05-13)",
+   "date": "20241111",
+   "family": "codeshelltester",
+   "agent_tag": "CodeShellTester",
+   "model": [
+    "gpt-4o-2024-05-13"
+   ],
+   "source": "results.json",
+   "rate": 0.31333333333333335
+  },
+  {
+   "folder": "20241113_navie-2-gpt4o-sonnet",
+   "name": "AppMap Navie v2",
+   "date": "20241113",
+   "family": "appmap",
+   "agent_tag": "AppMap Navie v2",
+   "model": [
+    "claude-3-5-sonnet-20241022",
+    "gpt-4o-2024-08-06"
+   ],
+   "source": "results.json",
+   "rate": 0.36
+  },
+  {
+   "folder": "20241117_moatless_claude-3.5-sonnet-20241022",
+   "name": "Moatless Tools + Claude 3.5 Sonnet (20241022)",
+   "date": "20241117",
+   "family": "moatless",
+   "agent_tag": "Moatless Tools",
+   "model": [
+    "claude-3-5-sonnet-20241022"
+   ],
+   "source": "results.json",
+   "rate": 0.38333333333333336
+  },
+  {
+   "folder": "20241117_reproducedRG_gpt4o",
+   "name": "reproducedRG",
+   "date": "20241117",
+   "family": "reproducedrg",
+   "agent_tag": "reproducedRG",
+   "model": [
+    "gpt-4o-2024-08-06"
+   ],
+   "source": "results.json",
+   "rate": 0.28
+  },
+  {
+   "folder": "20241122_devlo",
+   "name": "devlo",
+   "date": "20241122",
+   "family": "devlo",
+   "agent_tag": "devlo",
+   "model": [
+    "claude-3-5-sonnet-20241022"
+   ],
+   "source": "results.json",
+   "rate": 0.47333333333333333
+  },
+  {
+   "folder": "20241127_globant_codefixer_agent",
+   "name": "Globant Code Fixer Agent",
+   "date": "20241127",
+   "family": "globant",
+   "agent_tag": "Globant Code Fixer Agent",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.48333333333333334
+  },
+  {
+   "folder": "20241128_SWE-Fixer_Qwen2.5-7b-retriever_Qwen2.5-72b-editor_20241128",
+   "name": "SWE-Fixer (Qwen2.5-7b retriever + Qwen2.5-72b editor) 20241128",
+   "date": "20241128",
+   "family": "swe-fixer",
+   "agent_tag": "SWE-Fixer",
+   "model": [
+    "Qwen 2.5"
+   ],
+   "source": "results.json",
+   "rate": 0.23333333333333334
+  },
+  {
+   "folder": "20241202_agentless-1.5_claude-3.5-sonnet-20241022",
+   "name": "Agentless-1.5 + Claude-3.5 Sonnet (20241022)",
+   "date": "20241202",
+   "family": "agentless",
+   "agent_tag": "Agentless-1.5",
+   "model": [
+    "claude-3-5-sonnet-20241022"
+   ],
+   "source": "results.json",
+   "rate": 0.4066666666666667
+  },
+  {
+   "folder": "20241203_KortixAI-AgentPress-sonnet-20241022",
+   "name": "Kortix AI (claude-3-5-sonnet-20241022)",
+   "date": "20241203",
+   "family": "kortixai",
+   "agent_tag": "Kortix AI",
+   "model": [
+    "claude-3-5-sonnet-20241022"
+   ],
+   "source": "results.json",
+   "rate": 0.3
+  },
+  {
+   "folder": "20241207_kodu_sonnet_v1",
+   "name": "Kodu-v1 + Claude-3.5 Sonnet (20241022)",
+   "date": "20241207",
+   "family": "kodu",
+   "agent_tag": "Kodu-v1",
+   "model": [
+    "claude-3-5-sonnet-20241022"
+   ],
+   "source": "results.json",
+   "rate": 0.44666666666666666
+  },
+  {
+   "folder": "20241208_gru",
+   "name": "Gru(2024-12-08)",
+   "date": "20241208",
+   "family": "gru",
+   "agent_tag": "Gru",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.4866666666666667
+  },
+  {
+   "folder": "20241220_PatchKitty-0.9_claude-3.5-sonnet-20241022",
+   "name": "PatchKitty-0.9 + Claude-3.5 Sonnet (20241022)",
+   "date": "20241220",
+   "family": "patchkitty",
+   "agent_tag": "PatchKitty-0.9",
+   "model": [
+    "claude-3-5-sonnet-20241022"
+   ],
+   "source": "results.json",
+   "rate": 0.41333333333333333
+  },
+  {
+   "folder": "20241220_blackboxai_agent_v1",
+   "name": "Blackbox AI Agent",
+   "date": "20241220",
+   "family": "blackbox",
+   "agent_tag": "Blackbox AI Agent",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.49
+  },
+  {
+   "folder": "20250104_codefuse-aais",
+   "name": "CodeFuse-AAIS",
+   "date": "20250104",
+   "family": "codefuse",
+   "agent_tag": "CodeFuse-AAIS",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.3566666666666667
+  },
+  {
+   "folder": "20250104_patched_codes_claude-3.5-sonnet-20241022",
+   "name": "Patched.Codes Patchwork",
+   "date": "20250104",
+   "family": "patched",
+   "agent_tag": "Patched.Codes Patchwork",
+   "model": [
+    "claude-3-5-sonnet-20241022"
+   ],
+   "source": "results.json",
+   "rate": 0.37
+  },
+  {
+   "folder": "20250111_moatless_deepseek_v3",
+   "name": "Moatless Tools + Deepseek V3",
+   "date": "20250111",
+   "family": "moatless",
+   "agent_tag": "Moatless Tools",
+   "model": [
+    "deepseek-chat"
+   ],
+   "source": "results.json",
+   "rate": 0.30666666666666664
+  },
+  {
+   "folder": "20250113_OpenCSG-Starship-Agentic-Coder_gpt4o",
+   "name": "OpenCSG Starship Agentic Coder + GPT 4 (0806)",
+   "date": "20250113",
+   "family": "opencsg",
+   "agent_tag": "OpenCSG Starship Agentic Coder",
+   "model": [
+    "gpt-4o-2024-08-06"
+   ],
+   "source": "results.json",
+   "rate": 0.39666666666666667
+  },
+  {
+   "folder": "20250113_OrcaLoca",
+   "name": "OrcaLoca + Agentless-1.5 + Claude-3.5 Sonnet (20241022)",
+   "date": "20250113",
+   "family": "agentless",
+   "agent_tag": "OrcaLoca + Agentless-1.5",
+   "model": [
+    "claude-3-5-sonnet-20241022"
+   ],
+   "source": "results.json",
+   "rate": 0.41
+  },
+  {
+   "folder": "20250114_Isoform",
+   "name": "Isoform",
+   "date": "20250114",
+   "family": "isoform",
+   "agent_tag": "Isoform",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.55
+  },
+  {
+   "folder": "20250114_moatless_claude-3.5-sonnet-20241022",
+   "name": "Moatless Tools + Claude 3.5 Sonnet (20241022)",
+   "date": "20250114",
+   "family": "moatless",
+   "agent_tag": "Moatless Tools",
+   "model": [
+    "claude-3-5-sonnet-20241022"
+   ],
+   "source": "results.json",
+   "rate": 0.39
+  },
+  {
+   "folder": "20250205_dars_agent_claude_3.5_sonnet_deepseek_r1",
+   "name": "DARS Agent",
+   "date": "20250205",
+   "family": "dars",
+   "agent_tag": "DARS Agent",
+   "model": [
+    "claude-3-5-sonnet-20241022",
+    "deepseek-reasoner"
+   ],
+   "source": "results.json",
+   "rate": 0.47
+  },
+  {
+   "folder": "20250207_aegis_o3mini",
+   "name": "Aegis - o3-mini_1.0",
+   "date": "20250207",
+   "family": "aegis",
+   "agent_tag": "Aegis",
+   "model": [
+    "o3-mini"
+   ],
+   "source": "results.json",
+   "rate": 0.30333333333333334
+  },
+  {
+   "folder": "20250214_agentless_lite_o3_mini",
+   "name": "Agentless Lite + O3 Mini (20250214)",
+   "date": "20250214",
+   "family": "agentless",
+   "agent_tag": "Agentless Lite",
+   "model": [
+    "o3-mini"
+   ],
+   "source": "results.json",
+   "rate": 0.3233333333333333
+  },
+  {
+   "folder": "20250226_sweagent_claude-3-7-sonnet-20250219",
+   "name": "SWE-agent + Claude 3.7 Sonnet",
+   "date": "20250226",
+   "family": "swe-agent",
+   "agent_tag": "SWE-agent",
+   "model": [
+    "claude-3-7-sonnet-20250219"
+   ],
+   "source": "results.json",
+   "rate": 0.48
+  },
+  {
+   "folder": "20250306_SWE-Fixer_Qwen2.5-7b-retriever_Qwen2.5-72b-editor",
+   "name": "SWE-Fixer (Qwen2.5-7b retriever + Qwen2.5-72b editor)",
+   "date": "20250306",
+   "family": "swe-fixer",
+   "agent_tag": "SWE-Fixer",
+   "model": [
+    "Qwen 2.5"
+   ],
+   "source": "results.json",
+   "rate": 0.24666666666666667
+  },
+  {
+   "folder": "20250310_codefuse-cgm",
+   "name": "CodeFuse-CGM",
+   "date": "20250310",
+   "family": "codefuse",
+   "agent_tag": "CodeFuse-CGM",
+   "model": null,
+   "source": "results.json",
+   "rate": 0.44
+  },
+  {
+   "folder": "20250425_Refact_Agent",
+   "name": "Refact.ai Agent",
+   "date": "20250425",
+   "family": "refact",
+   "agent_tag": "Refact.ai Agent",
+   "model": [
+    "claude-3-7-sonnet-20250219",
+    "o4-mini"
+   ],
+   "source": "results.json",
+   "rate": 0.6
+  },
+  {
+   "folder": "20250509_Lingxi_claude-3-5-sonnet-20241022",
+   "name": "Lingxi",
+   "date": "20250509",
+   "family": "lingxi",
+   "agent_tag": "Lingxi",
+   "model": [
+    "claude-3-5-sonnet-20241022"
+   ],
+   "source": "results.json",
+   "rate": 0.4266666666666667
+  },
+  {
+   "folder": "20250515_codartai",
+   "name": "Codart AI",
+   "date": "20250515",
+   "family": "codartai",
+   "agent_tag": "Codart AI",
+   "model": [
+    "claude-3-5-haiku-latest",
+    "claude-3.5-sonnet-latest"
+   ],
+   "source": "results.json",
+   "rate": 0.4166666666666667
+  },
+  {
+   "folder": "20250526_sweagent_claude-4-sonnet-20250514",
+   "name": "SWE-agent + Claude 4 Sonnet",
+   "date": "20250526",
+   "family": "swe-agent",
+   "agent_tag": "SWE-agent",
+   "model": [
+    "claude-4-sonnet-20250514"
+   ],
+   "source": "results.json",
+   "rate": 0.5666666666666667
+  },
+  {
+   "folder": "20250528_Codev",
+   "name": "Codev",
+   "date": "20250528",
+   "family": "codev",
+   "agent_tag": "Codev",
+   "model": [
+    "claude-3-7-sonnet-20250219",
+    "claude-3-5-haiku-20241022",
+    "gemini-2.5-pro-preview-05-06",
+    "gemini-2.5-flash-preview-04-17",
+    "o4-mini-2025-04-16",
+    "gpt-4o-mini",
+    "text-embedding-3-small"
+   ],
+   "source": "results.json",
+   "rate": 0.49
+  },
+  {
+   "folder": "20250609_KGCompass_deepseek-v3",
+   "name": "KGCompass + DeepSeek V3",
+   "date": "20250609",
+   "family": "kgcompass",
+   "agent_tag": "KGCompass",
+   "model": [
+    "deepseek-v3"
+   ],
+   "source": "results.json",
+   "rate": 0.36666666666666664
+  },
+  {
+   "folder": "20250613_ExpeRepair-v1.0",
+   "name": "ExpeRepair-v1.0",
+   "date": "20250613",
+   "family": "experepair",
+   "agent_tag": "ExpeRepair-v1.0",
+   "model": [
+    "claude-3.5-sonnet-20241022",
+    "o3-mini",
+    "o4-mini"
+   ],
+   "source": "results.json",
+   "rate": 0.48333333333333334
+  },
+  {
+   "folder": "20250619_KGCompass_claude-3.5-sonnet-20241022",
+   "name": "KGCompass + Claude 3.5 Sonnet (20241022)",
+   "date": "20250619",
+   "family": "kgcompass",
+   "agent_tag": "KGCompass",
+   "model": [
+    "claude-3-5-sonnet-20241022"
+   ],
+   "source": "results.json",
+   "rate": 0.46
+  },
+  {
+   "folder": "20250625_ExpeRepair-v1_claude-4-sonnet-20250514",
+   "name": "ExpeRepair-v1.0 + Claude 4 Sonnet",
+   "date": "20250625",
+   "family": "experepair",
+   "agent_tag": "ExpeRepair-v1.0",
+   "model": [
+    "claude-4-sonnet-20250514",
+    "o3-mini",
+    "o4-mini"
+   ],
+   "source": "results.json",
+   "rate": 0.6033333333333334
+  },
+  {
+   "folder": "20250625_SemAgent_Multi-v1_Claude3.7Sonnet_Gemini2.5Pro",
+   "name": "SemAgent_Multi-v1.0",
+   "date": "20250625",
+   "family": "semagent",
+   "agent_tag": "SemAgent_Multi-v1.0",
+   "model": [
+    "claude-3-7-sonnet-20250219",
+    "gemini-2.5-pro-preview-05-06"
+   ],
+   "source": "results.json",
+   "rate": 0.5166666666666667
+  },
+  {
+   "folder": "20250627_agentless_MCTS-Refine-7B",
+   "name": "MCTS-Refine-7B",
+   "date": "20250627",
+   "family": "agentless",
+   "agent_tag": "MCTS-Refine-7B",
+   "model": [
+    "MCTS-Refine-7B"
+   ],
+   "source": "results.json",
+   "rate": 0.16333333333333333
+  },
+  {
+   "folder": "20250901_entroPO_R2E_QwenCoder30BA3B",
+   "name": "EntroPO + R2E + Qwen3-Coder-30B-A3B-Instruct",
+   "date": "20250901",
+   "family": "entropo",
+   "agent_tag": "EntroPO + R2E",
+   "model": [
+    "Qwen3-Coder-30B-A3B-Instruct"
+   ],
+   "source": "results.json",
+   "rate": 0.45
+  },
+  {
+   "folder": "20250901_entroPO_R2E_QwenCoder30BA3B_tts",
+   "name": "EntroPO + R2E + Qwen3-Coder-30B-A3B-Instruct",
+   "date": "20250901",
+   "family": "entropo",
+   "agent_tag": "EntroPO + R2E",
+   "model": [
+    "Qwen3-Coder-30B-A3B-Instruct"
+   ],
+   "source": "results.json",
+   "rate": 0.49666666666666665
+  },
+  {
+   "folder": "20250906_KGCompass_claude-4-sonnet-20250514",
+   "name": "KGCompass + Claude 4 Sonnet (20250514)",
+   "date": "20250906",
+   "family": "kgcompass",
+   "agent_tag": "KGCompass",
+   "model": [
+    "claude-4-sonnet-20250514"
+   ],
+   "source": "results.json",
+   "rate": 0.5833333333333334
+  },
+  {
+   "folder": "20250911_isea_claude-3.5-sonnet-20241022",
+   "name": "Isea",
+   "date": "20250911",
+   "family": "isea",
+   "agent_tag": "Isea",
+   "model": [
+    "claude-3.5-sonnet-20241022"
+   ],
+   "source": "results.json",
+   "rate": 0.5133333333333333
+  }
+ ],
+ "n_summary_cells": 0
+}

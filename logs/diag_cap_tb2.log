@@ -1,0 +1,1 @@
+tb2 K=9: ours(cap) 0.840  ours(no cap) 0.858  Fluid 0.858 | cap−Fluid -0.017 [-0.031 -0.003]  nocap−Fluid +0.001 [-0.009  0.01 ] | ATLAS 0.851  nocap−ATLAS +0.007 [-0.001  0.014]

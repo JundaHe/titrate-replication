@@ -1,0 +1,1 @@
+hal:taubench_airline K=5: ours(cap) 0.513  ours(no cap) 0.486  Fluid 0.455 | cap−Fluid +0.059 [-0.008  0.122]  nocap−Fluid +0.031 [-0.008  0.071]

@@ -1,0 +1,1 @@
+indep_lite K=30: ours(cap) 0.846  ours(no cap) 0.870  Fluid 0.852 | cap−Fluid -0.006 [-0.028  0.015]  nocap−Fluid +0.017 [0.002 0.032]

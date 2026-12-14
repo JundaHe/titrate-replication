@@ -1,0 +1,6 @@
+indep_verified@chrono random rep 0 done (106s) lam=1.0 lam_cert=1.0 eps=0.04: K=69 hit=0.91 eps=0.03: K=96 hit=0.89 eps=0.02: K=176 hit=0.80
+indep_verified@chrono random rep 1 done (116s) lam=1.0 lam_cert=100.0 eps=0.04: K=63 hit=0.86 eps=0.03: K=107 hit=0.84 eps=0.02: K=181 hit=0.77
+indep_verified@chrono random rep 2 done (125s) lam=1.0 lam_cert=3.0 eps=0.04: K=60 hit=0.82 eps=0.03: K=99 hit=0.82 eps=0.02: K=167 hit=0.80
+indep_verified@chrono random rep 3 done (138s) lam=1.0 lam_cert=10.0 eps=0.04: K=62 hit=0.84 eps=0.03: K=123 hit=0.91 eps=0.02: K=200 hit=0.84
+indep_verified@chrono random rep 4 done (147s) lam=1.0 lam_cert=30.0 eps=0.04: K=56 hit=0.82 eps=0.03: K=97 hit=0.86 eps=0.02: K=170 hit=0.82
+indep_verified@chrono random rep 5 done (157s) lam=1.0 lam_cert=10.0 eps=0.04: K=58 hit=0.84 eps=0.03: K=92 hit=0.86 eps=0.02: K=163 hit=0.86
